@@ -1,0 +1,63 @@
+{
+  "id": "original-regret-condition-61",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "せっかく来たのに、席が空いていませんね。",
+      "reading": "Sekkaku kita noni, seki ga aite imasen ne.",
+      "hans": "好不容易来了，可是没空位呢。",
+      "hant": "好不容易來了，可是沒空位呢。"
+    },
+    {
+      "ja": "早めに予約すればよかったです。",
+      "reading": "Hayame ni yoyaku sureba yokatta desu.",
+      "hans": "早知道就提前预约了。",
+      "hant": "早知道就提前預約了。"
+    },
+    {
+      "ja": "今日は駅の近くで別の店を探しましょう。",
+      "reading": "Kyō wa eki no chikaku de betsu no mise o sagashimashō.",
+      "hans": "今天就在车站附近找家别的店吧。",
+      "hant": "今天就在車站附近找家別的店吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「予約」是什么意思？",
+      "hant": "「予約」是什么意思？",
+      "choices": [
+        "别的、另外的",
+        "座位",
+        "预约"
+      ],
+      "answer": 2,
+      "whyHans": "「予約」在这里是“预约”。",
+      "whyHant": "「予約」在這里是“預約”。"
+    },
+    {
+      "hans": "还没查时间就出门了，想说「早知道就先查了」，选哪句？",
+      "hant": "還沒查時間就出門了，想說「早知道就先查了」，選哪句？",
+      "choices": [
+        "先に調べるつもりです",
+        "先に調べておきます",
+        "先に調べればよかったです"
+      ],
+      "answer": 2,
+      "whyHans": "「調べればよかった」表达对过去的选择感到后悔。",
+      "whyHant": "「調べればよかった」表達對過去的選擇感到后悔。"
+    },
+    {
+      "hans": "哪句的意思是「早知道就提前预约了。」？",
+      "hant": "哪句的意思是「早知道就提前預約了。」？",
+      "choices": [
+        "今日は駅の近くで別の店を探しましょう。",
+        "早めに予約すればよかったです。",
+        "せっかく来たのに、席が空いていませんね。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "original-unchanged-state-76",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "窓を開けたまま出かけてしまいました。",
+      "reading": "Mado o aketa mama dekakete shimaimashita.",
+      "hans": "我窗户开着就出门了。",
+      "hant": "我窗戶開著就出門了。"
+    },
+    {
+      "ja": "午後から雨が降るそうですよ。",
+      "reading": "Gogo kara ame ga furu sō desu yo.",
+      "hans": "听说下午要下雨。",
+      "hant": "聽說下午要下雨。"
+    },
+    {
+      "ja": "じゃあ、昼休みに家に戻ります。",
+      "reading": "Jā, hiruyasumi ni ie ni modorimasu.",
+      "hans": "那我午休时回家一趟。",
+      "hant": "那我午休時回家一趟。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「窓」是什么意思？",
+      "hant": "「窓」是什么意思？",
+      "choices": [
+        "午休",
+        "窗户",
+        "返回"
+      ],
+      "answer": 1,
+      "whyHans": "「窓」在这里是“窗户”。",
+      "whyHant": "「窓」在這里是“窗戶”。"
+    },
+    {
+      "hans": "哪句表示「没脱外套就坐下了」？",
+      "hant": "哪句表示「沒脫外套就坐下了」？",
+      "choices": [
+        "上着を脱いでから座りました。",
+        "上着を脱がないまま座りました。",
+        "上着を着て席を立ちました。"
+      ],
+      "answer": 1,
+      "whyHans": "「脱がないまま」强调坐下时依然穿着外套。",
+      "whyHant": "「脫がないまま」強調坐下時依然穿著外套。"
+    },
+    {
+      "hans": "哪句的意思是「我窗户开着就出门了。」？",
+      "hant": "哪句的意思是「我窗戶開著就出門了。」？",
+      "choices": [
+        "じゃあ、昼休みに家に戻ります。",
+        "午後から雨が降るそうですよ。",
+        "窓を開けたまま出かけてしまいました。"
+      ],
+      "answer": 2,
+      "whyHans": "这句话对应例句中的意思。",
+      "whyHant": "這句話對應例句中的意思。"
+    }
+  ]
+}

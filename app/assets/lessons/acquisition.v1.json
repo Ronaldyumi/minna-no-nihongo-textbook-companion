@@ -1,0 +1,63 @@
+{
+  "id": "original-acquisition-36",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "最近、何かできるようになりましたか。",
+      "reading": "Saikin, nanika dekiru yō ni narimashita ka.",
+      "hans": "最近你学会做什么了吗？",
+      "hant": "最近你學會做什么了嗎？"
+    },
+    {
+      "ja": "練習して、ひらがなで手紙が書けるようになりました。",
+      "reading": "Renshū shite, hiragana de tegami ga kakeru yō ni narimashita.",
+      "hans": "练习之后，我已经能用平假名写信了。",
+      "hant": "練習之后，我已經能用平假名寫信了。"
+    },
+    {
+      "ja": "次は短い日記にも挑戦したいです。",
+      "reading": "Tsugi wa mijikai nikki ni mo chōsen shitai desu.",
+      "hans": "接下来我也想试试写简短的日记。",
+      "hant": "接下來我也想試試寫簡短的日記。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「練習」是什么意思？",
+      "hant": "「練習」是什么意思？",
+      "choices": [
+        "日记",
+        "练习",
+        "信"
+      ],
+      "answer": 1,
+      "whyHans": "「練習」在这里表示练习。",
+      "whyHant": "「練習」在這里表示練習。"
+    },
+    {
+      "hans": "哪句强调「现在已经能读了」？",
+      "hant": "哪句強調「現在已經能讀了」？",
+      "choices": [
+        "読むために来ました",
+        "読まないようにしています",
+        "読めるようになりました"
+      ],
+      "answer": 2,
+      "whyHans": "「动词可能形＋ようになりました」表示从以前不会到现在能做。例如「読めるようになりました」不是只读成功一次，而是学会了读。",
+      "whyHant": "「動詞可能形＋ようになりました」表示從以前不會到現在能做。例如「読めるようになりました」不是只讀成功一次，而是學會了讀。"
+    },
+    {
+      "hans": "哪句的意思是「练习之后，我已经能用平假名写信了」？",
+      "hant": "哪句的意思是「練習之后，我已經能用平假名寫信了」？",
+      "choices": [
+        "練習して、ひらがなで手紙が書けるようになりました。",
+        "次は短い日記にも挑戦したいです。",
+        "最近、何かできるようになりましたか。"
+      ],
+      "answer": 0,
+      "whyHans": "正确句是「練習して、ひらがなで手紙が書けるようになりました。」。",
+      "whyHant": "正確句是「練習して、ひらがなで手紙が書けるようになりました。」。"
+    }
+  ]
+}

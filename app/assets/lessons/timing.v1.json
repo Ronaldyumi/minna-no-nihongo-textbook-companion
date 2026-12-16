@@ -1,0 +1,63 @@
+{
+  "id": "original-timing-24",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "家を出るとき、窓を閉めますか。",
+      "reading": "Ie o deru toki, mado o shimemasu ka.",
+      "hans": "出门时你会关窗吗？",
+      "hant": "出門時你會關窗嗎？"
+    },
+    {
+      "ja": "はい、出るときはいつも閉めます。",
+      "reading": "Hai, deru toki wa itsumo shimemasu.",
+      "hans": "会，出门时一向会关。",
+      "hant": "會，出門時一向會關。"
+    },
+    {
+      "ja": "帰ったときに窓を開けます。",
+      "reading": "Kaetta toki ni mado o akemasu.",
+      "hans": "回来时会开窗。",
+      "hant": "回來時會開窗。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「窓」是什么意思？",
+      "hant": "「窓」是什么意思？",
+      "choices": [
+        "窗",
+        "家",
+        "打开"
+      ],
+      "answer": 0,
+      "whyHans": "「窓」在这里表示窗。",
+      "whyHant": "「窓」在這里表示窗。"
+    },
+    {
+      "hans": "「正要出去时」对应哪项？",
+      "hant": "「正要出去時」對應哪項？",
+      "choices": [
+        "出るとき",
+        "出たとき",
+        "出るから"
+      ],
+      "answer": 0,
+      "whyHans": "「动词＋とき」表示做某事的时候。「出るとき」可指正要出去，「出たとき」则表示出去已经发生。",
+      "whyHant": "「動詞＋とき」表示做某事的時候。「出るとき」可指正要出去，「出たとき」則表示出去已經發生。"
+    },
+    {
+      "hans": "哪句的意思是「会，出门时一向会关」？",
+      "hant": "哪句的意思是「會，出門時一向會關」？",
+      "choices": [
+        "帰ったときに窓を開けます。",
+        "家を出るとき、窓を閉めますか。",
+        "はい、出るときはいつも閉めます。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「はい、出るときはいつも閉めます。」。",
+      "whyHant": "正確句是「はい、出るときはいつも閉めます。」。"
+    }
+  ]
+}

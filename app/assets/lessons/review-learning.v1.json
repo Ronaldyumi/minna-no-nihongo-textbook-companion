@@ -1,0 +1,63 @@
+{
+  "id": "original-review-learning-100",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "この半年の勉強を振り返ると、会話の聞き取りが楽になりました。",
+      "reading": "Kono hantoshi no benkyō o furikaeru to, kaiwa no kikitori ga raku ni narimashita.",
+      "hans": "回顾这半年的学习，听懂对话变容易了。",
+      "hant": "回顧這半年的學習，聽懂對話變容易了。"
+    },
+    {
+      "ja": "短い会話を何度も聞いたので、よく使う表現が分かるようになりました。",
+      "reading": "Mijikai kaiwa o nando mo kiita node, yoku tsukau hyōgen ga wakaru yō ni narimashita.",
+      "hans": "因为反复听短对话，我现在能听懂常用表达了。",
+      "hant": "因為反復聽短對話，我現在能聽懂常用表達了。"
+    },
+    {
+      "ja": "次は自分の言葉で話すために、一分間の録音を続けます。",
+      "reading": "Tsugi wa jibun no kotoba de hanasu tame ni, ippunkan no rokuon o tsuzukemasu.",
+      "hans": "接下来，为了能用自己的话说，我会坚持做一分钟录音。",
+      "hant": "接下來，為了能用自己的話說，我會堅持做一分鐘錄音。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「半年」在本课是什么意思？",
+      "hant": "「半年」在本課是什么意思？",
+      "choices": [
+        "回顾",
+        "表达",
+        "半年"
+      ],
+      "answer": 2,
+      "whyHans": "「半年」是“半年”。",
+      "whyHant": "「半年」是“半年”。"
+    },
+    {
+      "hans": "哪项说明练习的目的，而不是已经取得的进步？",
+      "hant": "哪項說明練習的目的，而不是已經取得的進步？",
+      "choices": [
+        "聞き取れるようになりました",
+        "何度も聞いたので",
+        "自分の言葉で話すために"
+      ],
+      "answer": 2,
+      "whyHans": "「ために」标出练习是为了达到什么目的。",
+      "whyHant": "「ために」標出練習是為了達到什么目的。"
+    },
+    {
+      "hans": "哪句的意思是「接下来，为了能用自己的话说，我会坚持做一分钟录音。」？",
+      "hant": "哪句的意思是「接下來，為了能用自己的話說，我會堅持做一分鐘錄音。」？",
+      "choices": [
+        "短い会話を何度も聞いたので、よく使う表現が分かるようになりました。",
+        "次は自分の言葉で話すために、一分間の録音を続けます。",
+        "この半年の勉強を振り返ると、会話の聞き取りが楽になりました。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应最后一句会话。",
+      "whyHant": "這句話對應最后一句會話。"
+    }
+  ]
+}

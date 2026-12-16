@@ -1,0 +1,63 @@
+{
+  "id": "original-time-04",
+  "version": 1,
+  "provenance": "Original project-authored beginner lesson; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "毎朝、何時に起きますか。",
+      "reading": "Maiasa, nanji ni okimasu ka.",
+      "hans": "你每天早上几点起床？",
+      "hant": "你每天早上幾點起床？"
+    },
+    {
+      "ja": "七時に起きます。",
+      "reading": "Shichiji ni okimasu.",
+      "hans": "我七点起床。固定时间后用「に」。",
+      "hant": "我七點起床。固定時間後用「に」。"
+    },
+    {
+      "ja": "わたしは七時半に起きます。",
+      "reading": "Watashi wa shichiji han ni okimasu.",
+      "hans": "我七点半起床。「半」是半小时。",
+      "hant": "我七點半起床。「半」是半小時。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「七時」怎么读？",
+      "hant": "「七時」怎麼讀？",
+      "choices": [
+        "しちじ",
+        "はちじ",
+        "しちじはん"
+      ],
+      "answer": 0,
+      "whyHans": "「七時」读「しちじ」；「七時半」才是七点半。",
+      "whyHant": "「七時」讀「しちじ」；「七時半」才是七點半。"
+    },
+    {
+      "hans": "选出「我七点起床」。",
+      "hant": "選出「我七點起床」。",
+      "choices": [
+        "七時を起きます。",
+        "七時に起きます。",
+        "七時半に起きます。"
+      ],
+      "answer": 1,
+      "whyHans": "起床的具体时刻用「に」。第三句说的是七点半。",
+      "whyHant": "起床的具體時刻用「に」。第三句說的是七點半。"
+    },
+    {
+      "hans": "早上你问同学每天几点起床，怎么说？",
+      "hant": "早上你問同學每天幾點起床，怎麼說？",
+      "choices": [
+        "今、何時ですか。",
+        "わたしは七時半に起きます。",
+        "毎朝、何時に起きますか。"
+      ],
+      "answer": 2,
+      "whyHans": "「今、何時ですか」问现在几点；这里问每天的起床时间。",
+      "whyHant": "「今、何時ですか」問現在幾點；這裡問每天的起床時間。"
+    }
+  ]
+}

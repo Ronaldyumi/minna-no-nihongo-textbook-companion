@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "original-intro-01",
+  "provenance": "Original lesson written for this local preview. Not affiliated with a textbook publisher; no textbook text, answer keys or audio were used.",
+  "examples": [
+    {
+      "ja": "はじめまして。",
+      "reading": "Hajimemashite.",
+      "hans": "初次见面。第一次见某人时使用。",
+      "hant": "初次見面。第一次見某人時使用。"
+    },
+    {
+      "ja": "わたしはミナです。",
+      "reading": "Watashi wa Mina desu.",
+      "hans": "我是米娜。这里的助词「は」读 wa，不读 ha。把「ミナ」换成自己的名字。",
+      "hant": "我是米娜。這裡的助詞「は」讀 wa，不讀 ha。把「ミナ」換成自己的名字。"
+    },
+    {
+      "ja": "よろしくおねがいします。",
+      "reading": "Yoroshiku onegai shimasu.",
+      "hans": "请多关照。可以用来结束这段自我介绍。",
+      "hant": "請多關照。可以用來結束這段自我介紹。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "第一次见面，哪一句适合作为开场？",
+      "hant": "第一次見面，哪一句適合作為開場？",
+      "choices": [
+        "はじめまして。",
+        "おやすみなさい。",
+        "さようなら。"
+      ],
+      "answer": 0,
+      "whyHans": "「はじめまして」用于初次见面。",
+      "whyHant": "「はじめまして」用於初次見面。"
+    },
+    {
+      "hans": "「我是米娜。」用日语怎么说？",
+      "hant": "「我是米娜。」用日語怎麼說？",
+      "choices": [
+        "ミナさんですか。",
+        "おはようございます。",
+        "わたしはミナです。"
+      ],
+      "answer": 2,
+      "whyHans": "「わたしは＋名字＋です」可以用来介绍自己的名字。",
+      "whyHant": "「わたしは＋名字＋です」可以用來介紹自己的名字。"
+    },
+    {
+      "hans": "用哪一句来结束这段自我介绍？",
+      "hant": "用哪一句來結束這段自我介紹？",
+      "choices": [
+        "おやすみなさい。",
+        "よろしくおねがいします。",
+        "はじめまして。"
+      ],
+      "answer": 1,
+      "whyHans": "在这段介绍的结尾，可以说「よろしくおねがいします」。",
+      "whyHant": "在這段介紹的結尾，可以說「よろしくおねがいします」。"
+    }
+  ]
+}

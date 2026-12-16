@@ -1,0 +1,63 @@
+{
+  "id": "original-permission-15",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "ここで写真を撮ってもいいですか。",
+      "reading": "Koko de shashin o totte mo ii desu ka.",
+      "hans": "可以在这里拍照吗？",
+      "hant": "可以在這里拍照嗎？"
+    },
+    {
+      "ja": "すみません、ここで写真を撮ってはいけません。",
+      "reading": "Sumimasen, koko de shashin o totte wa ikemasen.",
+      "hans": "不好意思，这里不能拍照。",
+      "hant": "不好意思，這里不能拍照。"
+    },
+    {
+      "ja": "わかりました。",
+      "reading": "Wakarimashita.",
+      "hans": "我明白了。",
+      "hant": "我明白了。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "哪项是「照片」？",
+      "hant": "哪項是「照片」？",
+      "choices": [
+        "しゃしん",
+        "しゃいん",
+        "しけん"
+      ],
+      "answer": 0,
+      "whyHans": "「写真」读「しゃしん」。",
+      "whyHant": "「寫真」讀「しゃしん」。"
+    },
+    {
+      "hans": "想问「可以喝水吗」，怎么说？",
+      "hant": "想問「可以喝水嗎」，怎么說？",
+      "choices": [
+        "水を飲んではいけません。",
+        "水を飲んでもいいですか。",
+        "水を飲みませんでした。"
+      ],
+      "answer": 1,
+      "whyHans": "「飲んでもいいですか」是询问许可。",
+      "whyHant": "「飲んでもいいですか」是詢問許可。"
+    },
+    {
+      "hans": "哪句是「这里不能拍照」？",
+      "hant": "哪句是「這里不能拍照」？",
+      "choices": [
+        "ここで写真を撮りました。",
+        "ここで写真を撮ってもいいです。",
+        "ここで写真を撮ってはいけません。"
+      ],
+      "answer": 2,
+      "whyHans": "「てはいけません」表示规则禁止。",
+      "whyHant": "「てはいけません」表示規則禁止。"
+    }
+  ]
+}

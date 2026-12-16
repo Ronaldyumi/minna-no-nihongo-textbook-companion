@@ -1,0 +1,63 @@
+{
+  "id": "original-shopping-06",
+  "version": 1,
+  "provenance": "Original project-authored beginner lesson; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "このりんごは一ついくらですか。",
+      "reading": "Kono ringo wa hitotsu ikura desu ka.",
+      "hans": "这种苹果一个多少钱？",
+      "hant": "這種蘋果一個多少錢？"
+    },
+    {
+      "ja": "一つ百円です。",
+      "reading": "Hitotsu hyaku en desu.",
+      "hans": "一个一百日元。「一つ」是数量，「百円」是价格。",
+      "hant": "一個一百日圓。「一つ」是數量，「百円」是價格。"
+    },
+    {
+      "ja": "りんごを二つください。",
+      "reading": "Ringo o futatsu kudasai.",
+      "hans": "请给我两个苹果。「二つ」读「ふたつ」。",
+      "hant": "請給我兩個蘋果。「二つ」讀「ふたつ」。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「两个」怎么读？",
+      "hant": "「兩個」怎麼讀？",
+      "choices": [
+        "ひとつ",
+        "ふたつ",
+        "みっつ"
+      ],
+      "answer": 1,
+      "whyHans": "「一つ、二つ、三つ」分别读「ひとつ、ふたつ、みっつ」。",
+      "whyHant": "「一つ、二つ、三つ」分別讀「ひとつ、ふたつ、みっつ」。"
+    },
+    {
+      "hans": "店员说「一つ百円です」，意思是什么？",
+      "hant": "店員說「一つ百円です」，意思是什麼？",
+      "choices": [
+        "两个一百日元",
+        "一共两百日元",
+        "一个一百日元"
+      ],
+      "answer": 2,
+      "whyHans": "「一つ」是一个，「百円」是 100 日元。",
+      "whyHant": "「一つ」是一個，「百円」是 100 日圓。"
+    },
+    {
+      "hans": "你决定买两个苹果，怎么对店员说？",
+      "hant": "你決定買兩個蘋果，怎麼對店員說？",
+      "choices": [
+        "りんごを二つください。",
+        "りんごを三つください。",
+        "このりんごは一ついくらですか。"
+      ],
+      "answer": 0,
+      "whyHans": "「物品＋を＋数量＋ください」表示请给我这个数量的东西。",
+      "whyHant": "「物品＋を＋數量＋ください」表示請給我這個數量的東西。"
+    }
+  ]
+}

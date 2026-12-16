@@ -1,0 +1,63 @@
+{
+  "id": "original-give-advice-34",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "発表の前に、何を練習したらいいですか。",
+      "reading": "Happyō no mae ni, nani o renshū shitara ii desu ka.",
+      "hans": "上台发表之前该练什么？",
+      "hant": "上臺發表之前該練什么？"
+    },
+    {
+      "ja": "最初の一分を練習したほうがいいですよ。",
+      "reading": "Saisho no ippun o renshū shita hō ga ii desu yo.",
+      "hans": "最好练一下开头那一分钟。",
+      "hant": "最好練一下開頭那一分鐘。"
+    },
+    {
+      "ja": "全部を暗記しないほうがいいです。",
+      "reading": "Zenbu o anki shinai hō ga ii desu.",
+      "hans": "最好不要把全部内容都背下来。",
+      "hant": "最好不要把全部內容都背下來。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「発表」是什么意思？",
+      "hant": "「発表」是什么意思？",
+      "choices": [
+        "最初",
+        "发表",
+        "背诵"
+      ],
+      "answer": 1,
+      "whyHans": "「発表」在这里是“发表”。",
+      "whyHant": "「発表」在這里是“發表”。"
+    },
+    {
+      "hans": "哪项是「最好不要背下来」？",
+      "hant": "哪項是「最好不要背下來」？",
+      "choices": [
+        "暗記したほうがいいです",
+        "暗記しないほうがいいです",
+        "暗記しました"
+      ],
+      "answer": 1,
+      "whyHans": "否定建议用「暗記しない＋ほうがいい」。",
+      "whyHant": "否定建議用「暗記しない＋ほうがいい」。"
+    },
+    {
+      "hans": "哪句的意思是「最好练一下开头那一分钟。」？",
+      "hant": "哪句的意思是「最好練一下開頭那一分鐘。」？",
+      "choices": [
+        "全部を暗記しないほうがいいです。",
+        "最初の一分を練習したほうがいいですよ。",
+        "発表の前に、何を練習したらいいですか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

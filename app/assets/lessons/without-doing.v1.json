@@ -1,0 +1,63 @@
+{
+  "id": "original-without-doing-77",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "正面の入り口には人が並んでいますね。",
+      "reading": "Shōmen no iriguchi ni wa hito ga narande imasu ne.",
+      "hans": "正门口有人在排队呢。",
+      "hant": "正門口有人在排隊呢。"
+    },
+    {
+      "ja": "横の入り口なら、並ばずに入れますよ。",
+      "reading": "Yoko no iriguchi nara, narabazu ni hairemasu yo.",
+      "hans": "从侧门的话，不用排队就能进。",
+      "hant": "從側門的話，不用排隊就能進。"
+    },
+    {
+      "ja": "では、横の入り口に行きましょう。",
+      "reading": "Dewa, yoko no iriguchi ni ikimashō.",
+      "hans": "那我们去侧门吧。",
+      "hant": "那我們去側門吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「正面」是什么意思？",
+      "hant": "「正面」是什么意思？",
+      "choices": [
+        "旁边；侧面",
+        "正面",
+        "排队"
+      ],
+      "answer": 1,
+      "whyHans": "「正面」在这里是“正面”。",
+      "whyHant": "「正面」在這里是“正面”。"
+    },
+    {
+      "hans": "哪项能把「予約しないで」换成同义的「～ずに」？",
+      "hant": "哪項能把「予約しないで」換成同義的「～ずに」？",
+      "choices": [
+        "予約しずに",
+        "予約せずに",
+        "予約さずに"
+      ],
+      "answer": 1,
+      "whyHans": "「予約する」里的「する」要变成「せずに」。",
+      "whyHant": "「予約する」里的「する」要變成「せずに」。"
+    },
+    {
+      "hans": "哪句的意思是「从侧门的话，不用排队就能进。」？",
+      "hant": "哪句的意思是「從側門的話，不用排隊就能進。」？",
+      "choices": [
+        "では、横の入り口に行きましょう。",
+        "横の入り口なら、並ばずに入れますよ。",
+        "正面の入り口には人が並んでいますね。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句中的意思。",
+      "whyHant": "這句話對應例句中的意思。"
+    }
+  ]
+}

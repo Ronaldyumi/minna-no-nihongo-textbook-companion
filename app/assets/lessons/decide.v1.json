@@ -1,0 +1,63 @@
+{
+  "id": "original-decide-45",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "来月から何か変えるんですか。",
+      "reading": "Raigetsu kara nanika kaerun desu ka.",
+      "hans": "下个月起打算做什么改变吗？",
+      "hant": "下個月起打算做什么改變嗎？"
+    },
+    {
+      "ja": "来月から、毎朝家で朝ご飯を作ることにしました。",
+      "reading": "Raigetsu kara, maiasa ie de asagohan o tsukuru koto ni shimashita.",
+      "hans": "我决定从下个月起每天在家做早餐。",
+      "hant": "我決定從下個月起每天在家做早餐。"
+    },
+    {
+      "ja": "それから、夜はコーヒーを飲まないことにしました。",
+      "reading": "Sorekara, yoru wa kōhī o nomanai koto ni shimashita.",
+      "hans": "另外，我决定晚上不喝咖啡了。",
+      "hant": "另外，我決定晚上不喝咖啡了。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「来月」是什么意思？",
+      "hant": "「來月」是什么意思？",
+      "choices": [
+        "下个月",
+        "早餐",
+        "晚上"
+      ],
+      "answer": 0,
+      "whyHans": "「来月」表示下个月。",
+      "whyHant": "「來月」表示下個月。"
+    },
+    {
+      "hans": "哪项明确表示「我决定不买」？",
+      "hant": "哪項明確表示「我決定不買」？",
+      "choices": [
+        "買わないことになっています",
+        "買わないことにしました",
+        "買うことにしました"
+      ],
+      "answer": 1,
+      "whyHans": "「辞书形／ない形＋ことにする」表示自己决定做或不做。已经作出决定时，可以说「～ことにしました」。",
+      "whyHant": "「辭書形／ない形＋ことにする」表示自己決定做或不做。已經作出決定時，可以說「～ことにしました」。"
+    },
+    {
+      "hans": "哪句的意思是「我决定从下个月起每天在家做早餐」？",
+      "hant": "哪句的意思是「我決定從下個月起每天在家做早餐」？",
+      "choices": [
+        "それから、夜はコーヒーを飲まないことにしました。",
+        "来月から何か変えるんですか。",
+        "来月から、毎朝家で朝ご飯を作ることにしました。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「来月から、毎朝家で朝ご飯を作ることにしました。」。",
+      "whyHant": "正確句是「來月から、毎朝家で朝ご飯を作ることにしました。」。"
+    }
+  ]
+}

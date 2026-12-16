@@ -1,0 +1,33 @@
+CREATE TABLE courses (
+  id TEXT NOT NULL PRIMARY KEY CHECK (length(trim(id)) > 0),
+  title TEXT NOT NULL CHECK (length(trim(title)) > 0)
+);
+
+CREATE TABLE course_levels (
+  id TEXT NOT NULL PRIMARY KEY CHECK (length(trim(id)) > 0),
+  course_id TEXT NOT NULL REFERENCES courses (id) ON DELETE RESTRICT,
+  title TEXT NOT NULL CHECK (length(trim(title)) > 0),
+  position INTEGER NOT NULL CHECK (position > 0),
+  UNIQUE (course_id, position)
+);
+
+CREATE TABLE lessons (
+  id TEXT NOT NULL PRIMARY KEY CHECK (length(trim(id)) > 0),
+  level_id TEXT NOT NULL REFERENCES course_levels (id) ON DELETE RESTRICT,
+  title TEXT NOT NULL CHECK (length(trim(title)) > 0),
+  position INTEGER NOT NULL CHECK (position > 0),
+  UNIQUE (level_id, position)
+);
+
+CREATE TABLE lesson_progress (
+  lesson_id TEXT NOT NULL PRIMARY KEY REFERENCES lessons (id) ON DELETE RESTRICT,
+  completed_at_utc_ms INTEGER NOT NULL CHECK (completed_at_utc_ms >= 0)
+);
+
+CREATE TABLE review_items (
+  lesson_id TEXT NOT NULL REFERENCES lessons (id) ON DELETE RESTRICT,
+  question_index INTEGER NOT NULL CHECK (question_index >= 0),
+  stage INTEGER NOT NULL CHECK (stage BETWEEN 0 AND 4),
+  due_at_utc_ms INTEGER NOT NULL CHECK (due_at_utc_ms >= 0),
+  PRIMARY KEY (lesson_id, question_index)
+);

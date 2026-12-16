@@ -1,0 +1,63 @@
+{
+  "id": "original-hearsay-42",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "週末の天気はどうですか。",
+      "reading": "Shūmatsu no tenki wa dō desu ka.",
+      "hans": "周末天气怎么样？",
+      "hant": "周末天氣怎么樣？"
+    },
+    {
+      "ja": "天気予報では、午後から雨が降るそうです。",
+      "reading": "Tenki yohō de wa, gogo kara ame ga furu sō desu.",
+      "hans": "天气预报说，下午开始会下雨。",
+      "hant": "天氣預報說，下午開始會下雨。"
+    },
+    {
+      "ja": "それなら、折り畳みの傘を持っていきます。",
+      "reading": "Sore nara, oritatami no kasa o motte ikimasu.",
+      "hans": "那我就带一把折叠伞去。",
+      "hant": "那我就帶一把折疊傘去。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「予報」是什么意思？",
+      "hant": "「予報」是什么意思？",
+      "choices": [
+        "周末",
+        "预报",
+        "伞"
+      ],
+      "answer": 1,
+      "whyHans": "「予報」在这里是“预报”。",
+      "whyHant": "「予報」在這里是“預報”。"
+    },
+    {
+      "hans": "哪项强调「听说要下雨」？",
+      "hant": "哪項強調「聽說要下雨」？",
+      "choices": [
+        "雨が降ります",
+        "雨が降りそうです",
+        "雨が降るそうです"
+      ],
+      "answer": 2,
+      "whyHans": "传闻接普通体「降る」，不是外观判断用的「降りそう」。",
+      "whyHant": "傳聞接普通體「降る」，不是外觀判斷用的「降りそう」。"
+    },
+    {
+      "hans": "哪句的意思是「天气预报说，下午开始会下雨。」？",
+      "hant": "哪句的意思是「天氣預報說，下午開始會下雨。」？",
+      "choices": [
+        "それなら、折り畳みの傘を持っていきます。",
+        "天気予報では、午後から雨が降るそうです。",
+        "週末の天気はどうですか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

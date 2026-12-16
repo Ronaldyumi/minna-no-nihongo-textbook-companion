@@ -1,0 +1,63 @@
+{
+  "id": "original-based-on-98",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "先月の記録に基づいて、今月の計画を立てました。",
+      "reading": "Sengetsu no kiroku ni motozuite, kongetsu no keikaku o tatemashita.",
+      "hans": "我根据上个月的记录制定了这个月的计划。",
+      "hant": "我根據上個月的記錄制定了這個月的計劃。"
+    },
+    {
+      "ja": "実際に使った金額も確認しましたか。",
+      "reading": "Jissai ni tsukatta kingaku mo kakunin shimashita ka.",
+      "hans": "也核对了实际花费吗？",
+      "hant": "也核對了實際花費嗎？"
+    },
+    {
+      "ja": "はい、買い物の明細を一つずつ見ました。",
+      "reading": "Hai, kaimono no meisai o hitotsu zutsu mimashita.",
+      "hans": "核对了，我一项一项看了购物明细。",
+      "hant": "核對了，我一項一項看了購物明細。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「記録」在本课是什么意思？",
+      "hant": "「記録」在本課是什么意思？",
+      "choices": [
+        "金额",
+        "明细",
+        "记录"
+      ],
+      "answer": 2,
+      "whyHans": "「記録」是“记录”。",
+      "whyHant": "「記録」是“記錄”。"
+    },
+    {
+      "hans": "哪项表示「依据记录制定计划」？",
+      "hant": "哪項表示「依據記錄制定計劃」？",
+      "choices": [
+        "記録に基づいて計画を立てる",
+        "計画をきっかけに記録を取る",
+        "計画について記録を読む"
+      ],
+      "answer": 0,
+      "whyHans": "「記録に基づいて」修饰制定计划的行动。",
+      "whyHant": "「記録に基づいて」修飾制定計劃的行動。"
+    },
+    {
+      "hans": "哪句的意思是「核对了，我一项一项看了购物明细。」？",
+      "hant": "哪句的意思是「核對了，我一項一項看了購物明細。」？",
+      "choices": [
+        "実際に使った金額も確認しましたか。",
+        "はい、買い物の明細を一つずつ見ました。",
+        "先月の記録に基づいて、今月の計画を立てました。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应最后一句会话。",
+      "whyHant": "這句話對應最后一句會話。"
+    }
+  ]
+}

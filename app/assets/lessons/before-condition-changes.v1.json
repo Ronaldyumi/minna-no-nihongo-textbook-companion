@@ -1,0 +1,63 @@
+{
+  "id": "original-before-condition-changes-53",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "夕方になる前に、何をしましょうか。",
+      "reading": "Yūgata ni naru mae ni, nani o shimashō ka.",
+      "hans": "傍晚之前我们做点什么？",
+      "hant": "傍晚之前我們做點什么？"
+    },
+    {
+      "ja": "明るいうちに橋の写真を撮りましょう。",
+      "reading": "Akarui uchi ni hashi no shashin o torimashō.",
+      "hans": "趁天还亮，我们给桥拍张照片吧。",
+      "hant": "趁天還亮，我們給橋拍張照片吧。"
+    },
+    {
+      "ja": "いいですね。帰りには川のそばも歩きたいです。",
+      "reading": "Ii desu ne. Kaeri ni wa kawa no soba mo arukitai desu.",
+      "hans": "好啊，回去时我还想沿着河边走走。",
+      "hant": "好啊，回去時我還想沿著河邊走走。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「夕方」是什么意思？",
+      "hant": "「夕方」是什么意思？",
+      "choices": [
+        "河",
+        "桥",
+        "傍晚"
+      ],
+      "answer": 2,
+      "whyHans": "「夕方」在这里是“傍晚”。",
+      "whyHant": "「夕方」在這里是“傍晚”。"
+    },
+    {
+      "hans": "想说「趁天还亮」，哪项合适？",
+      "hant": "想說「趁天還亮」，哪項合適？",
+      "choices": [
+        "暗くなってから",
+        "明るいうちに",
+        "明るくなるまで待って"
+      ],
+      "answer": 1,
+      "whyHans": "「明るい」描述现有状态，「うちに」表示趁这个状态还在。",
+      "whyHant": "「明るい」描述現有狀態，「うちに」表示趁這個狀態還在。"
+    },
+    {
+      "hans": "哪句的意思是「趁天还亮，我们给桥拍张照片吧。」？",
+      "hant": "哪句的意思是「趁天還亮，我們給橋拍張照片吧。」？",
+      "choices": [
+        "いいですね。帰りには川のそばも歩きたいです。",
+        "明るいうちに橋の写真を撮りましょう。",
+        "夕方になる前に、何をしましょうか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

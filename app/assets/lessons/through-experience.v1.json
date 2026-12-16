@@ -1,0 +1,63 @@
+{
+  "id": "original-through-experience-71",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "初めての朝市はどうでしたか。",
+      "reading": "Hajimete no asaichi wa dō deshita ka.",
+      "hans": "第一次去早市感觉怎么样？",
+      "hant": "第一次去早市感覺怎么樣？"
+    },
+    {
+      "ja": "朝市を通して、近所の人と知り合えました。",
+      "reading": "Asaichi o tōshite, kinjo no hito to shiriaemashita.",
+      "hans": "通过早市，我认识了附近的人。",
+      "hant": "通過早市，我認識了附近的人。"
+    },
+    {
+      "ja": "来月は私も店の手伝いをしたいです。",
+      "reading": "Raigetsu wa watashi mo mise no tetsudai o shitai desu.",
+      "hans": "下个月我也想去摊位帮忙。",
+      "hant": "下個月我也想去攤位幫忙。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「朝市」是什么意思？",
+      "hant": "「朝市」是什么意思？",
+      "choices": [
+        "附近、邻里",
+        "早市",
+        "帮忙"
+      ],
+      "answer": 1,
+      "whyHans": "这里指早市。",
+      "whyHant": "這里指早市。"
+    },
+    {
+      "hans": "哪项表示「通过烹饪课」？",
+      "hant": "哪項表示「通過烹飪課」？",
+      "choices": [
+        "料理教室のあとで",
+        "料理教室を通して",
+        "料理教室について"
+      ],
+      "answer": 1,
+      "whyHans": "「を通して」把一段经历和收获联系起来。",
+      "whyHant": "「を通して」把一段經歷和收獲聯系起來。"
+    },
+    {
+      "hans": "哪句的意思是「通过早市，我认识了附近的人。」？",
+      "hant": "哪句的意思是「通過早市，我認識了附近的人。」？",
+      "choices": [
+        "来月は私も店の手伝いをしたいです。",
+        "朝市を通して、近所の人と知り合えました。",
+        "初めての朝市はどうでしたか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句对应题干的意思。",
+      "whyHant": "這句對應題干的意思。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "original-try-doing-32",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "このお菓子を食べたことがありますか。",
+      "reading": "Kono okashi o tabeta koto ga arimasu ka.",
+      "hans": "你吃过这种点心吗？",
+      "hant": "你吃過這種點心嗎？"
+    },
+    {
+      "ja": "いいえ、一つ食べてみます。",
+      "reading": "Iie, hitotsu tabete mimasu.",
+      "hans": "没有，我试吃一个。",
+      "hant": "沒有，我試吃一個。"
+    },
+    {
+      "ja": "では、こちらの味も試してみてください。",
+      "reading": "Dewa, kochira no aji mo tameshite mite kudasai.",
+      "hans": "那也请试试这个口味。",
+      "hant": "那也請試試這個口味。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「お菓子」是什么意思？",
+      "hant": "「お菓子」是什么意思？",
+      "choices": [
+        "味道",
+        "点心",
+        "尝试"
+      ],
+      "answer": 1,
+      "whyHans": "「お菓子」在这里是“点心”。",
+      "whyHant": "「お菓子」在這里是“點心”。"
+    },
+    {
+      "hans": "「试着写」怎么说？",
+      "hant": "「試著寫」怎么說？",
+      "choices": [
+        "書きながら",
+        "書いておきます",
+        "書いてみます"
+      ],
+      "answer": 2,
+      "whyHans": "接在「書いて」后面的「みます」表示试试看。",
+      "whyHant": "接在「書いて」后面的「みます」表示試試看。"
+    },
+    {
+      "hans": "哪句的意思是「没有，我试吃一个。」？",
+      "hant": "哪句的意思是「沒有，我試吃一個。」？",
+      "choices": [
+        "では、こちらの味も試してみてください。",
+        "いいえ、一つ食べてみます。",
+        "このお菓子を食べたことがありますか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

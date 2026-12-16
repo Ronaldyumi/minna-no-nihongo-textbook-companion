@@ -1,0 +1,63 @@
+{
+  "id": "original-on-verge-of-action-79",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "店を出ようとしたとき、傘を忘れたことに気づきました。",
+      "reading": "Mise o deyō to shita toki, kasa o wasureta koto ni kizukimashita.",
+      "hans": "正要走出店门时，我发现忘拿伞了。",
+      "hant": "正要走出店門時，我發現忘拿傘了。"
+    },
+    {
+      "ja": "傘はどこにありましたか。",
+      "reading": "Kasa wa doko ni arimashita ka.",
+      "hans": "伞放在哪里？",
+      "hant": "傘放在哪里？"
+    },
+    {
+      "ja": "入り口の横の傘立てにありました。",
+      "reading": "Iriguchi no yoko no kasatate ni arimashita.",
+      "hans": "在入口旁边的伞架上。",
+      "hant": "在入口旁邊的傘架上。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「出る」是什么意思？",
+      "hant": "「出る」是什么意思？",
+      "choices": [
+        "察觉；发现",
+        "离开；出去",
+        "伞架"
+      ],
+      "answer": 1,
+      "whyHans": "「出る」在这里是“离开；出去”。",
+      "whyHant": "「出る」在這里是“離開；出去”。"
+    },
+    {
+      "hans": "哪句表示「正要起身时，电话响了」？",
+      "hant": "哪句表示「正要起身時，電話響了」？",
+      "choices": [
+        "立ったあとで電話が鳴りました。",
+        "立とうとしたとき、電話が鳴りました。",
+        "立つ前から電話が鳴っていました。"
+      ],
+      "answer": 1,
+      "whyHans": "「立とうとしたとき」指正准备起身的那个时刻。",
+      "whyHant": "「立とうとしたとき」指正準備起身的那個時刻。"
+    },
+    {
+      "hans": "哪句的意思是「正要走出店门时，我发现忘拿伞了。」？",
+      "hant": "哪句的意思是「正要走出店門時，我發現忘拿傘了。」？",
+      "choices": [
+        "入り口の横の傘立てにありました。",
+        "傘はどこにありましたか。",
+        "店を出ようとしたとき、傘を忘れたことに気づきました。"
+      ],
+      "answer": 2,
+      "whyHans": "这句话对应例句中的意思。",
+      "whyHant": "這句話對應例句中的意思。"
+    }
+  ]
+}

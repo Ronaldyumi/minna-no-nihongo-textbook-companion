@@ -1,0 +1,63 @@
+{
+  "id": "original-weekend-09",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "週末、一緒に映画を見ませんか。",
+      "reading": "Shūmatsu, issho ni eiga o mimasen ka.",
+      "hans": "周末要不要一起看电影？",
+      "hant": "週末要不要一起看電影？"
+    },
+    {
+      "ja": "いいですね。土曜日に行きましょう。",
+      "reading": "Ii desu ne. Doyōbi ni ikimashō.",
+      "hans": "好啊。我们周六去吧。",
+      "hant": "好啊。我們週六去吧。"
+    },
+    {
+      "ja": "じゃ、二時に駅で会いましょう。",
+      "reading": "Ja, niji ni eki de aimashō.",
+      "hans": "那我们两点在车站见吧。",
+      "hant": "那我們兩點在車站見吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「週末」怎么读？",
+      "hant": "「週末」怎麼讀？",
+      "choices": [
+        "しゅうまつ",
+        "げつまつ",
+        "どようび"
+      ],
+      "answer": 0,
+      "whyHans": "「週末」读「しゅうまつ」，表示周末。",
+      "whyHant": "「週末」讀「しゅうまつ」，表示週末。"
+    },
+    {
+      "hans": "你想礼貌邀请朋友一起看电影，怎么说？",
+      "hant": "你想禮貌邀請朋友一起看電影，怎麼說？",
+      "choices": [
+        "映画を見ました。",
+        "一緒に映画を見ませんか。",
+        "一緒に映画を見ません。"
+      ],
+      "answer": 1,
+      "whyHans": "句末「ませんか」在这里是邀请；没有「か」就成了否定陈述。",
+      "whyHant": "句末「ませんか」在這裡是邀請；沒有「か」就成了否定陳述。"
+    },
+    {
+      "hans": "选出「两点在车站见吧」。",
+      "hant": "選出「兩點在車站見吧」。",
+      "choices": [
+        "三時に駅で会いましょう。",
+        "二時に学校で会いましょう。",
+        "二時に駅で会いましょう。"
+      ],
+      "answer": 2,
+      "whyHans": "「二時に」是两点，「駅で」是在车站。",
+      "whyHant": "「二時に」是兩點，「駅で」是在車站。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "original-keep-action-84",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "日本語で日記を書くのは大変でしたか。",
+      "reading": "Nihongo de nikki o kaku no wa taihen deshita ka.",
+      "hans": "用日语写日记辛苦吗？",
+      "hant": "用日語寫日記辛苦嗎？"
+    },
+    {
+      "ja": "最初は大変でしたが、一か月間書き続けました。",
+      "reading": "Saisho wa taihen deshita ga, ikkagetsukan kakitsuzukemashita.",
+      "hans": "一开始辛苦，不过我坚持写了一个月。",
+      "hant": "一開始辛苦，不過我堅持寫了一個月。"
+    },
+    {
+      "ja": "毎日短くても、続けるといいですね。",
+      "reading": "Mainichi mijikakutemo, tsuzukeru to ii desu ne.",
+      "hans": "每天写得短一点也没关系，坚持下去很好。",
+      "hant": "每天寫得短一點也沒關系，堅持下去很好。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「日記」是什么意思？",
+      "hant": "「日記」是什么意思？",
+      "choices": [
+        "最初",
+        "日记",
+        "继续、坚持"
+      ],
+      "answer": 1,
+      "whyHans": "「日記」在这里是“日记”。",
+      "whyHant": "「日記」在這里是“日記”。"
+    },
+    {
+      "hans": "哪项强调「一直写了一个月」？",
+      "hant": "哪項強調「一直寫了一個月」？",
+      "choices": [
+        "一か月前に書き始めました",
+        "一か月後に書くつもりです",
+        "一か月間書き続けました"
+      ],
+      "answer": 2,
+      "whyHans": "「一か月間」是持续的长度，「書き続けました」强调不断地写。",
+      "whyHant": "「一か月間」是持續的長度，「書き続けました」強調不斷地寫。"
+    },
+    {
+      "hans": "哪句的意思是「一开始辛苦，不过我坚持写了一个月。」？",
+      "hant": "哪句的意思是「一開始辛苦，不過我堅持寫了一個月。」？",
+      "choices": [
+        "毎日短くても、続けるといいですね。",
+        "最初は大変でしたが、一か月間書き続けました。",
+        "日本語で日記を書くのは大変でしたか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

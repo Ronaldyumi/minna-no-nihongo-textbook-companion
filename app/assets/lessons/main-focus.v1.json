@@ -1,0 +1,63 @@
+{
+  "id": "original-main-focus-94",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "今回の展示では、どんな作品を見られますか。",
+      "reading": "Konkai no tenji de wa, donna sakuhin o miraremasu ka.",
+      "hans": "这次展览能看到什么样的作品？",
+      "hant": "這次展覽能看到什么樣的作品？"
+    },
+    {
+      "ja": "地元の作家の絵を中心に、写真も展示します。",
+      "reading": "Jimoto no sakka no e o chūshin ni, shashin mo tenji shimasu.",
+      "hans": "展览以本地创作者的画为主，也会展出照片。",
+      "hant": "展覽以本地創作者的畫為主，也會展出照片。"
+    },
+    {
+      "ja": "絵に加えて写真も見られるんですね。",
+      "reading": "E ni kuwaete shashin mo mirareru n desu ne.",
+      "hans": "也就是说，除了画还能看到照片啊。",
+      "hant": "也就是說，除了畫還能看到照片啊。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「地元」是什么意思？",
+      "hant": "「地元」是什么意思？",
+      "choices": [
+        "作品",
+        "本地",
+        "中心、重点"
+      ],
+      "answer": 1,
+      "whyHans": "这里指本地。",
+      "whyHant": "這里指本地。"
+    },
+    {
+      "hans": "哪项表示「主要介绍车站附近的店，也会介绍其他店」？",
+      "hant": "哪項表示「主要介紹車站附近的店，也會介紹其他店」？",
+      "choices": [
+        "駅の近くの店は紹介しません",
+        "駅の近くの店しか紹介しません",
+        "駅の近くの店を中心に紹介します"
+      ],
+      "answer": 2,
+      "whyHans": "「を中心に」表示以这些店为主，不排除其他店。",
+      "whyHant": "「を中心に」表示以這些店為主，不排除其他店。"
+    },
+    {
+      "hans": "哪句的意思是「展览以本地创作者的画为主，也会展出照片。」？",
+      "hant": "哪句的意思是「展覽以本地創作者的畫為主，也會展出照片。」？",
+      "choices": [
+        "絵に加えて写真も見られるんですね。",
+        "地元の作家の絵を中心に、写真も展示します。",
+        "今回の展示では、どんな作品を見られますか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句对应题干的意思。",
+      "whyHant": "這句對應題干的意思。"
+    }
+  ]
+}

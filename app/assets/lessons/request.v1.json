@@ -1,0 +1,63 @@
+{
+  "id": "original-request-14",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "すみません、窓を開けてください。",
+      "reading": "Sumimasen, mado o akete kudasai.",
+      "hans": "不好意思，请打开窗户。",
+      "hant": "不好意思，請打開窗戶。"
+    },
+    {
+      "ja": "はい、今開けます。",
+      "reading": "Hai, ima akemasu.",
+      "hans": "好的，现在打开。",
+      "hant": "好的，現在打開。"
+    },
+    {
+      "ja": "助かりました。ありがとうございます。",
+      "reading": "Tasukarimashita. Arigatō gozaimasu.",
+      "hans": "帮大忙了，谢谢。",
+      "hant": "幫大忙了，謝謝。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「窓」怎么读？",
+      "hant": "「窓」怎么讀？",
+      "choices": [
+        "まど",
+        "いりぐち",
+        "とびら"
+      ],
+      "answer": 0,
+      "whyHans": "「窓」读「まど」，是窗户。",
+      "whyHant": "「窓」讀「まど」，是窗戶。"
+    },
+    {
+      "hans": "「待ちます」的て形是什么？",
+      "hant": "「待ちます」的て形是什么？",
+      "choices": [
+        "待ちて",
+        "待って",
+        "待んで"
+      ],
+      "answer": 1,
+      "whyHans": "「待つ」的て形是「待って」。",
+      "whyHant": "「待つ」的て形是「待って」。"
+    },
+    {
+      "hans": "「请读这本书」怎么说？",
+      "hant": "「請讀這本書」怎么說？",
+      "choices": [
+        "この本を読みました。",
+        "この本を読みますてください。",
+        "この本を読んでください。"
+      ],
+      "answer": 2,
+      "whyHans": "「読む」的て形是「読んで」，接「ください」。",
+      "whyHant": "「読む」的て形是「読んで」，接「ください」。"
+    }
+  ]
+}

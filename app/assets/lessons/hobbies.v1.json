@@ -1,0 +1,63 @@
+{
+  "id": "original-hobbies-07",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "何が好きですか。",
+      "reading": "Nani ga suki desu ka.",
+      "hans": "你喜欢什么？",
+      "hant": "你喜歡什麼？"
+    },
+    {
+      "ja": "音楽が好きです。",
+      "reading": "Ongaku ga suki desu.",
+      "hans": "我喜欢音乐。",
+      "hant": "我喜歡音樂。"
+    },
+    {
+      "ja": "わたしは映画が好きです。",
+      "reading": "Watashi wa eiga ga suki desu.",
+      "hans": "我喜欢电影。",
+      "hant": "我喜歡電影。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「音楽」怎么读？",
+      "hant": "「音楽」怎麼讀？",
+      "choices": [
+        "おんがく",
+        "えいが",
+        "おんせい"
+      ],
+      "answer": 0,
+      "whyHans": "「音楽」读「おんがく」，「映画」读「えいが」。",
+      "whyHant": "「音楽」讀「おんがく」，「映画」讀「えいが」。"
+    },
+    {
+      "hans": "「我喜欢音乐」的空格填什么？「私は音楽（　）好きです。」",
+      "hant": "「我喜歡音樂」的空格填什麼？「私は音楽（　）好きです。」",
+      "choices": [
+        "を",
+        "に",
+        "が"
+      ],
+      "answer": 2,
+      "whyHans": "「好きです」喜欢的对象前用「が」。",
+      "whyHant": "「好きです」喜歡的對象前用「が」。"
+    },
+    {
+      "hans": "你想问对方喜欢什么，怎么说？",
+      "hant": "你想問對方喜歡什麼，怎麼說？",
+      "choices": [
+        "映画はどこですか。",
+        "何が好きですか。",
+        "音楽が好きです。"
+      ],
+      "answer": 1,
+      "whyHans": "「何が好きですか」问的是喜欢的对象。",
+      "whyHant": "「何が好きですか」問的是喜歡的對象。"
+    }
+  ]
+}

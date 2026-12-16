@@ -1,0 +1,63 @@
+{
+  "id": "original-quote-21",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "田中さんは何と言っていましたか。",
+      "reading": "Tanaka-san wa nan to itte imashita ka.",
+      "hans": "田中说了什么？",
+      "hant": "田中說了什么？"
+    },
+    {
+      "ja": "午後から来ると言っていました。",
+      "reading": "Gogo kara kuru to itte imashita.",
+      "hans": "他说下午来。",
+      "hant": "他說下午來。"
+    },
+    {
+      "ja": "三時に帰ると言っていました。",
+      "reading": "Sanji ni kaeru to itte imashita.",
+      "hans": "他说三点回去。",
+      "hant": "他說三點回去。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「午後」是什么意思？",
+      "hant": "「午後」是什么意思？",
+      "choices": [
+        "下午",
+        "回去",
+        "三点"
+      ],
+      "answer": 0,
+      "whyHans": "「午後」在这里表示下午。",
+      "whyHant": "「午後」在這里表示下午。"
+    },
+    {
+      "hans": "「行く（　）言っていました」中哪个助词引出引用？",
+      "hant": "「行く（　）言っていました」中哪個助詞引出引用？",
+      "choices": [
+        "と",
+        "を",
+        "が"
+      ],
+      "answer": 0,
+      "whyHans": "把听到的话用「と」引出，再接「言っていました」。",
+      "whyHant": "把聽到的話用「と」引出，再接「言っていました」。"
+    },
+    {
+      "hans": "哪句的意思是「他说下午来」？",
+      "hant": "哪句的意思是「他說下午來」？",
+      "choices": [
+        "三時に帰ると言っていました。",
+        "田中さんは何と言っていましたか。",
+        "午後から来ると言っていました。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「午後から来ると言っていました。」。",
+      "whyHant": "正確句是「午後から來ると言っていました。」。"
+    }
+  ]
+}

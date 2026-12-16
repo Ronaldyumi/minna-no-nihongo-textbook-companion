@@ -1,0 +1,63 @@
+{
+  "id": "original-each-time-73",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "いつも川沿いの道を通るんですか。",
+      "reading": "Itsumo kawazoi no michi o tōru n desu ka.",
+      "hans": "你总走沿河的那条路吗？",
+      "hant": "你總走沿河的那條路嗎？"
+    },
+    {
+      "ja": "はい、ここを通るたびに鳥の声が聞こえます。",
+      "reading": "Hai, koko o tōru tabi ni tori no koe ga kikoemasu.",
+      "hans": "是的，每次经过这里都能听见鸟叫。",
+      "hant": "是的，每次經過這里都能聽見鳥叫。"
+    },
+    {
+      "ja": "きょうは橋の近くで少し休みましょう。",
+      "reading": "Kyō wa hashi no chikaku de sukoshi yasumimashō.",
+      "hans": "今天我们在桥附近休息一会儿吧。",
+      "hant": "今天我們在橋附近休息一會兒吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「川沿い」是什么意思？",
+      "hant": "「川沿い」是什么意思？",
+      "choices": [
+        "鸟",
+        "沿河",
+        "声音"
+      ],
+      "answer": 1,
+      "whyHans": "这里指沿河。",
+      "whyHant": "這里指沿河。"
+    },
+    {
+      "hans": "哪项表示「每次收到信」？",
+      "hant": "哪項表示「每次收到信」？",
+      "choices": [
+        "手紙が届くまで",
+        "手紙が届くたびに",
+        "手紙が届いたばかりで"
+      ],
+      "answer": 1,
+      "whyHans": "「届くたびに」强调反复发生时的每一次。",
+      "whyHant": "「屆くたびに」強調反復發生時的每一次。"
+    },
+    {
+      "hans": "哪句的意思是「是的，每次经过这里都能听见鸟叫。」？",
+      "hant": "哪句的意思是「是的，每次經過這里都能聽見鳥叫。」？",
+      "choices": [
+        "きょうは橋の近くで少し休みましょう。",
+        "はい、ここを通るたびに鳥の声が聞こえます。",
+        "いつも川沿いの道を通るんですか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句对应题干的意思。",
+      "whyHant": "這句對應題干的意思。"
+    }
+  ]
+}

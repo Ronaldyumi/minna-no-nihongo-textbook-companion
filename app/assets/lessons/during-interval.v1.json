@@ -1,0 +1,63 @@
+{
+  "id": "original-during-interval-41",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "バスが来るまで、少し時間がありますね。",
+      "reading": "Basu ga kuru made, sukoshi jikan ga arimasu ne.",
+      "hans": "离公交车来还有一点时间呢。",
+      "hant": "離公交車來還有一點時間呢。"
+    },
+    {
+      "ja": "待っている間に、母に電話します。",
+      "reading": "Matte iru aida ni, haha ni denwa shimasu.",
+      "hans": "我趁等车的时候给妈妈打个电话。",
+      "hant": "我趁等車的時候給媽媽打個電話。"
+    },
+    {
+      "ja": "じゃあ、私は飲み物を買ってきます。",
+      "reading": "Jā, watashi wa nomimono o katte kimasu.",
+      "hans": "那我去买点喝的再回来。",
+      "hant": "那我去買點喝的再回來。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「時間」是什么意思？",
+      "hant": "「時間」是什么意思？",
+      "choices": [
+        "等待",
+        "电话",
+        "时间"
+      ],
+      "answer": 2,
+      "whyHans": "「時間」在这里是“时间”。",
+      "whyHant": "「時間」在這里是“時間”。"
+    },
+    {
+      "hans": "「趁等候时」用哪项？",
+      "hant": "「趁等候時」用哪項？",
+      "choices": [
+        "待ってから",
+        "待っている間に",
+        "待つために"
+      ],
+      "answer": 1,
+      "whyHans": "「間に」表示在等待这一段时间内。",
+      "whyHant": "「間に」表示在等待這一段時間內。"
+    },
+    {
+      "hans": "哪句的意思是「我趁等车的时候给妈妈打个电话。」？",
+      "hant": "哪句的意思是「我趁等車的時候給媽媽打個電話。」？",
+      "choices": [
+        "じゃあ、私は飲み物を買ってきます。",
+        "待っている間に、母に電話します。",
+        "バスが来るまで、少し時間がありますね。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

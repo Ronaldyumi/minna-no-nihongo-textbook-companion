@@ -1,0 +1,63 @@
+{
+  "id": "original-recent-change-54",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "この町には長く住んでいますか。",
+      "reading": "Kono machi ni wa nagaku sunde imasu ka.",
+      "hans": "你在这个镇上住了很久吗？",
+      "hant": "你在這個鎮上住了很久嗎？"
+    },
+    {
+      "ja": "いいえ、先週ここに引っ越したばかりです。",
+      "reading": "Iie, senshū koko ni hikkoshita bakari desu.",
+      "hans": "没有，我上星期才搬到这里。",
+      "hant": "沒有，我上星期才搬到這里。"
+    },
+    {
+      "ja": "それなら、近くの店をいくつか紹介しますね。",
+      "reading": "Sore nara, chikaku no mise o ikutsuka shōkai shimasu ne.",
+      "hans": "那我给你介绍附近的几家店吧。",
+      "hant": "那我給你介紹附近的幾家店吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「先週」是什么意思？",
+      "hant": "「先週」是什么意思？",
+      "choices": [
+        "搬家",
+        "上星期",
+        "介绍"
+      ],
+      "answer": 1,
+      "whyHans": "「先週」在这里是“上星期”。",
+      "whyHant": "「先週」在這里是“上星期”。"
+    },
+    {
+      "hans": "哪句说明「刚搬家」？",
+      "hant": "哪句說明「剛搬家」？",
+      "choices": [
+        "これから引っ越します",
+        "引っ越したばかりです",
+        "ずっとここに住んでいます"
+      ],
+      "answer": 1,
+      "whyHans": "「引っ越した＋ばかり」表达搬家是最近发生的。",
+      "whyHant": "「引っ越した＋ばかり」表達搬家是最近發生的。"
+    },
+    {
+      "hans": "哪句的意思是「没有，我上星期才搬到这里。」？",
+      "hant": "哪句的意思是「沒有，我上星期才搬到這里。」？",
+      "choices": [
+        "それなら、近くの店をいくつか紹介しますね。",
+        "いいえ、先週ここに引っ越したばかりです。",
+        "この町には長く住んでいますか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

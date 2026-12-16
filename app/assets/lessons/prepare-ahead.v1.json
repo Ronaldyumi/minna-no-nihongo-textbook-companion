@@ -1,0 +1,63 @@
+{
+  "id": "original-prepare-ahead-31",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "あしたの旅行の前に、何をしますか。",
+      "reading": "Ashita no ryokō no mae ni, nani o shimasu ka.",
+      "hans": "明天出发旅行前要做些什么？",
+      "hant": "明天出發旅行前要做些什么？"
+    },
+    {
+      "ja": "今晩、切符を買っておきます。",
+      "reading": "Konban, kippu o katte okimasu.",
+      "hans": "今晚先把票买好。",
+      "hant": "今晚先把票買好。"
+    },
+    {
+      "ja": "私はホテルの住所を調べておきます。",
+      "reading": "Watashi wa hoteru no jūsho o shirabete okimasu.",
+      "hans": "我会先查好酒店地址。",
+      "hant": "我會先查好酒店地址。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「切符」是什么意思？",
+      "hant": "「切符」是什么意思？",
+      "choices": [
+        "今晚",
+        "地址",
+        "车票"
+      ],
+      "answer": 2,
+      "whyHans": "「切符」在这里是“车票”。",
+      "whyHant": "「切符」在這里是“車票”。"
+    },
+    {
+      "hans": "哪项表示「先查好」？",
+      "hant": "哪項表示「先查好」？",
+      "choices": [
+        "調べました",
+        "調べておきます",
+        "調べてあります"
+      ],
+      "answer": 1,
+      "whyHans": "「調べておきます」是计划先查好，不是在报告查完后的状态。",
+      "whyHant": "「調べておきます」是計劃先查好，不是在報告查完后的狀態。"
+    },
+    {
+      "hans": "哪句的意思是「我会先查好酒店地址。」？",
+      "hant": "哪句的意思是「我會先查好酒店地址。」？",
+      "choices": [
+        "私はホテルの住所を調べておきます。",
+        "今晩、切符を買っておきます。",
+        "あしたの旅行の前に、何をしますか。"
+      ],
+      "answer": 0,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

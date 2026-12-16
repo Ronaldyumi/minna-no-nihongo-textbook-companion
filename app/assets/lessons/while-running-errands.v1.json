@@ -1,0 +1,63 @@
+{
+  "id": "original-while-running-errands-74",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "午後、図書館に本を返しに行きます。",
+      "reading": "Gogo, toshokan ni hon o kaeshi ni ikimasu.",
+      "hans": "下午我会去图书馆还书。",
+      "hant": "下午我會去圖書館還書。"
+    },
+    {
+      "ja": "行くついでに、近くの店でパンを買います。",
+      "reading": "Iku tsuide ni, chikaku no mise de pan o kaimasu.",
+      "hans": "去的路上，我会顺便在附近的店买面包。",
+      "hant": "去的路上，我會順便在附近的店買面包。"
+    },
+    {
+      "ja": "それなら、夕食の分もお願いします。",
+      "reading": "Sore nara, yūshoku no bun mo onegai shimasu.",
+      "hans": "那麻烦也买上晚饭的份。",
+      "hant": "那麻煩也買上晚飯的份。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「図書館」是什么意思？",
+      "hant": "「図書館」是什么意思？",
+      "choices": [
+        "归还",
+        "图书馆",
+        "晚饭"
+      ],
+      "answer": 1,
+      "whyHans": "这里指图书馆。",
+      "whyHant": "這里指圖書館。"
+    },
+    {
+      "hans": "哪项表示「去邮局时顺便买信封」？",
+      "hant": "哪項表示「去郵局時順便買信封」？",
+      "choices": [
+        "郵便局へ行くたびに封筒を買います",
+        "郵便局へ行くついでに封筒を買います",
+        "封筒を買わないようにします"
+      ],
+      "answer": 1,
+      "whyHans": "「ついでに」表示借去邮局的机会顺便做。",
+      "whyHant": "「ついでに」表示借去郵局的機會順便做。"
+    },
+    {
+      "hans": "哪句的意思是「去的路上，我会顺便在附近的店买面包。」？",
+      "hant": "哪句的意思是「去的路上，我會順便在附近的店買面包。」？",
+      "choices": [
+        "それなら、夕食の分もお願いします。",
+        "行くついでに、近くの店でパンを買います。",
+        "午後、図書館に本を返しに行きます。"
+      ],
+      "answer": 1,
+      "whyHans": "这句对应题干的意思。",
+      "whyHant": "這句對應題干的意思。"
+    }
+  ]
+}

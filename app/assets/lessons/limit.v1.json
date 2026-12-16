@@ -1,0 +1,63 @@
+{
+  "id": "original-limit-65",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "映画の切符はまだありますか。",
+      "reading": "Eiga no kippu wa mada arimasu ka.",
+      "hans": "电影票还有吗？",
+      "hant": "電影票還有嗎？"
+    },
+    {
+      "ja": "すみません、夜の回は一枚しか残っていません。",
+      "reading": "Sumimasen, yoru no kai wa ichimai shika nokotte imasen.",
+      "hans": "不好意思，晚场只剩一张。",
+      "hant": "不好意思，晚場只剩一張。"
+    },
+    {
+      "ja": "二人なので、別の回を探します。",
+      "reading": "Futari na node, betsu no kai o sagashimasu.",
+      "hans": "我们有两个人，再找一场吧。",
+      "hant": "我們有兩個人，再找一場吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「切符」是什么意思？",
+      "hant": "「切符」是什么意思？",
+      "choices": [
+        "票",
+        "一张",
+        "另外"
+      ],
+      "answer": 0,
+      "whyHans": "「切符」表示票。",
+      "whyHant": "「切符」表示票。"
+    },
+    {
+      "hans": "哪句表示「只剩三张」？",
+      "hant": "哪句表示「只剩三張」？",
+      "choices": [
+        "三枚も残っていません",
+        "三枚しか残っていません",
+        "三枚しか残っています"
+      ],
+      "answer": 1,
+      "whyHans": "「しか」和否定谓语搭配，表示只有这么多。「一枚しかない」侧重觉得少；「一枚だけある」只是说有一张。",
+      "whyHant": "「しか」和否定謂語搭配，表示只有這么多。「一枚しかない」側重覺得少；「一枚だけある」只是說有一張。"
+    },
+    {
+      "hans": "哪句的意思是「不好意思，晚场只剩一张」？",
+      "hant": "哪句的意思是「不好意思，晚場只剩一張」？",
+      "choices": [
+        "二人なので、別の回を探します。",
+        "映画の切符はまだありますか。",
+        "すみません、夜の回は一枚しか残っていません。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「すみません、夜の回は一枚しか残っていません。」。",
+      "whyHant": "正確句是「すみません、夜の回は一枚しか殘っていません。」。"
+    }
+  ]
+}

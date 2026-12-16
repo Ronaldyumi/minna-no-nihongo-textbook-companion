@@ -1,0 +1,44 @@
+name: minna_no_nihongo_learning_app
+description: "Free cross-platform offline-first Japanese learning app."
+publish_to: 'none'
+version: 0.2.0+2
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.1.0
+  flutter_riverpod: 3.5.0
+  go_router: 18.2.0
+  intl: any
+  url_launcher: 6.3.2
+  drift: 2.36.0
+  sqlite3: 3.9.3
+  path_provider: 2.1.6
+  audioplayers: 6.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: 2.36.0
+  build_runner: ^2.15.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/fonts/OFL.txt
+    - assets/lessons/
+    - path: web/mnn_audio/
+      platforms: [ios, macos, windows]
+  fonts:
+    - family: MinnaPreviewSans
+      fonts:
+        - asset: assets/fonts/MinnaPreviewSans-Regular.ttf
+        - asset: assets/fonts/MinnaPreviewSans-Bold.ttf
+          weight: 700

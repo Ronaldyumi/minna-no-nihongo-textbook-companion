@@ -1,0 +1,63 @@
+{
+  "id": "original-thought-22",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "この公園はどうですか。",
+      "reading": "Kono kōen wa dō desu ka.",
+      "hans": "这个公园怎么样？",
+      "hant": "這個公園怎么樣？"
+    },
+    {
+      "ja": "静かでいいと思います。",
+      "reading": "Shizuka de ii to omoimasu.",
+      "hans": "我觉得这里安静，很不错。",
+      "hant": "我覺得這里安靜，很不錯。"
+    },
+    {
+      "ja": "夕方はもっと静かだと思います。",
+      "reading": "Yūgata wa motto shizuka da to omoimasu.",
+      "hans": "我觉得傍晚更安静。",
+      "hant": "我覺得傍晚更安靜。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「公園」是什么意思？",
+      "hant": "「公園」是什么意思？",
+      "choices": [
+        "公园",
+        "安静",
+        "傍晚"
+      ],
+      "answer": 0,
+      "whyHans": "「公園」在这里表示公园。",
+      "whyHant": "「公園」在這里表示公園。"
+    },
+    {
+      "hans": "哪句是「我觉得方便」？",
+      "hant": "哪句是「我覺得方便」？",
+      "choices": [
+        "便利だと思います",
+        "便利なと思います",
+        "便利を思います"
+      ],
+      "answer": 0,
+      "whyHans": "「普通体＋と思います」表达个人看法。名词或な形容词作肯定判断时常接「だと思います」。",
+      "whyHant": "「普通體＋と思います」表達個人看法。名詞或な形容詞作肯定判斷時常接「だと思います」。"
+    },
+    {
+      "hans": "哪句的意思是「我觉得这里安静，很不错」？",
+      "hant": "哪句的意思是「我覺得這里安靜，很不錯」？",
+      "choices": [
+        "夕方はもっと静かだと思います。",
+        "この公園はどうですか。",
+        "静かでいいと思います。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「静かでいいと思います。」。",
+      "whyHant": "正確句是「靜かでいいと思います。」。"
+    }
+  ]
+}

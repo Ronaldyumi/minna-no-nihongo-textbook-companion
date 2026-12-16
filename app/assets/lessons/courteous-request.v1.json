@@ -1,0 +1,63 @@
+{
+  "id": "original-courteous-request-44",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "すみません、この荷物を預かっていただけませんか。",
+      "reading": "Sumimasen, kono nimotsu o azukatte itadakemasen ka.",
+      "hans": "不好意思，能帮我暂时保管这件行李吗？",
+      "hant": "不好意思，能幫我暫時保管這件行李嗎？"
+    },
+    {
+      "ja": "はい、この受付でお預かりできます。",
+      "reading": "Hai, kono uketsuke de oazukari dekimasu.",
+      "hans": "可以，这个服务台可以寄存。",
+      "hant": "可以，這個服務臺可以寄存。"
+    },
+    {
+      "ja": "助かります。夕方、取りに来ます。",
+      "reading": "Tasukarimasu. Yūgata, tori ni kimasu.",
+      "hans": "帮大忙了。我傍晚来取。",
+      "hant": "幫大忙了。我傍晚來取。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「荷物」是什么意思？",
+      "hant": "「荷物」是什么意思？",
+      "choices": [
+        "接待处、服务台",
+        "行李",
+        "代为保管"
+      ],
+      "answer": 1,
+      "whyHans": "「荷物」在这里是“行李”。",
+      "whyHant": "「荷物」在這里是“行李”。"
+    },
+    {
+      "hans": "在柜台请人帮忙保管行李，哪句最客气？",
+      "hant": "在柜臺請人幫忙保管行李，哪句最客氣？",
+      "choices": [
+        "荷物を預かっています",
+        "荷物を預かってください",
+        "荷物を預かっていただけませんか"
+      ],
+      "answer": 2,
+      "whyHans": "「預かっていただけませんか」用较委婉的问句提出请求。",
+      "whyHant": "「預かっていただけませんか」用較委婉的問句提出請求。"
+    },
+    {
+      "hans": "哪句的意思是「不好意思，能帮我暂时保管这件行李吗？」？",
+      "hant": "哪句的意思是「不好意思，能幫我暫時保管這件行李嗎？」？",
+      "choices": [
+        "助かります。夕方、取りに来ます。",
+        "はい、この受付でお預かりできます。",
+        "すみません、この荷物を預かっていただけませんか。"
+      ],
+      "answer": 2,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

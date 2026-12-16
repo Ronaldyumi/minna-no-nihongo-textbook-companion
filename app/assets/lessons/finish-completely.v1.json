@@ -1,0 +1,63 @@
+{
+  "id": "original-finish-completely-82",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "図書館で借りた小説はどうでしたか。",
+      "reading": "Toshokan de karita shōsetsu wa dō deshita ka.",
+      "hans": "从图书馆借的小说怎么样？",
+      "hant": "從圖書館借的小說怎么樣？"
+    },
+    {
+      "ja": "長かったですが、週末に読みきりました。",
+      "reading": "Nagakatta desu ga, shūmatsu ni yomikirimashita.",
+      "hans": "虽然很长，不过我周末把它读完了。",
+      "hant": "雖然很長，不過我周末把它讀完了。"
+    },
+    {
+      "ja": "次は短い小説を一緒に読みませんか。",
+      "reading": "Tsugi wa mijikai shōsetsu o issho ni yomimasen ka.",
+      "hans": "下次要不要一起读篇短小说？",
+      "hant": "下次要不要一起讀篇短小說？"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「小説」是什么意思？",
+      "hant": "「小説」是什么意思？",
+      "choices": [
+        "一本",
+        "小说",
+        "使用"
+      ],
+      "answer": 1,
+      "whyHans": "「小説」在这里是“小说”。",
+      "whyHant": "「小説」在這里是“小說”。"
+    },
+    {
+      "hans": "哪项表示「读完了整本书」？",
+      "hant": "哪項表示「讀完了整本書」？",
+      "choices": [
+        "本を読みきりました",
+        "本を読み始めました",
+        "本を少しだけ読みました"
+      ],
+      "answer": 0,
+      "whyHans": "「読みきる」强调不是读了一部分，而是完全读完。",
+      "whyHant": "「読みきる」強調不是讀了一部分，而是完全讀完。"
+    },
+    {
+      "hans": "哪句的意思是「虽然很长，不过我周末把它读完了。」？",
+      "hant": "哪句的意思是「雖然很長，不過我周末把它讀完了。」？",
+      "choices": [
+        "次は短い小説を一緒に読みませんか。",
+        "長かったですが、週末に読みきりました。",
+        "図書館で借りた小説はどうでしたか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

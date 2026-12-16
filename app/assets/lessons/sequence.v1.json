@@ -1,0 +1,63 @@
+{
+  "id": "original-sequence-17",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "朝ご飯を食べてから、学校へ行きます。",
+      "reading": "Asagohan o tabete kara, gakkō e ikimasu.",
+      "hans": "吃完早饭再去学校。",
+      "hant": "吃完早飯再去學校。"
+    },
+    {
+      "ja": "家を出る前に、歯を磨きますか。",
+      "reading": "Ie o deru mae ni, ha o migakimasu ka.",
+      "hans": "出门前刷牙吗？",
+      "hant": "出門前刷牙嗎？"
+    },
+    {
+      "ja": "はい、朝ご飯を食べてから歯を磨きます。",
+      "reading": "Hai, asagohan o tabete kara ha o migakimasu.",
+      "hans": "对，我吃完早饭再刷牙。",
+      "hant": "對，我吃完早飯再刷牙。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「歯」的读法是什么？",
+      "hant": "「歯」的讀法是什么？",
+      "choices": [
+        "は",
+        "て",
+        "め"
+      ],
+      "answer": 0,
+      "whyHans": "「歯」单独时读「は」，表示牙齿。",
+      "whyHant": "「歯」單獨時讀「は」，表示牙齒。"
+    },
+    {
+      "hans": "吃完再出门：「朝ご飯を（　）から、家を出ます。」",
+      "hant": "吃完再出門：「朝ご飯を（　）から、家を出ます。」",
+      "choices": [
+        "食べます",
+        "食べて",
+        "食べる"
+      ],
+      "answer": 1,
+      "whyHans": "「てから」前需要て形「食べて」。",
+      "whyHant": "「てから」前需要て形「食べて」。"
+    },
+    {
+      "hans": "哪句表示先去图书馆，再去商店？",
+      "hant": "哪句表示先去圖書館，再去商店？",
+      "choices": [
+        "店へ行ってから、図書館へ行きます。",
+        "図書館と店が近いです。",
+        "図書館へ行ってから、店へ行きます。"
+      ],
+      "answer": 2,
+      "whyHans": "放在「から」前的动作先发生。",
+      "whyHant": "放在「から」前的動作先發生。"
+    }
+  ]
+}

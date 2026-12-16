@@ -1,0 +1,63 @@
+{
+  "id": "original-while-29",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "音楽を聞きながら、何をしますか。",
+      "reading": "Ongaku o kikinagara, nani o shimasu ka.",
+      "hans": "你会一边听音乐一边做什么？",
+      "hant": "你會一邊聽音樂一邊做什么？"
+    },
+    {
+      "ja": "音楽を聞きながら机を片付けます。",
+      "reading": "Ongaku o kikinagara tsukue o katazukemasu.",
+      "hans": "我边听音乐边收拾桌子。",
+      "hant": "我邊聽音樂邊收拾桌子。"
+    },
+    {
+      "ja": "時々、歌いながら洗濯をします。",
+      "reading": "Tokidoki, utainagara sentaku o shimasu.",
+      "hans": "有时我边唱歌边洗衣服。",
+      "hant": "有時我邊唱歌邊洗衣服。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「音楽」是什么意思？",
+      "hant": "「音楽」是什么意思？",
+      "choices": [
+        "音乐",
+        "桌子",
+        "洗衣"
+      ],
+      "answer": 0,
+      "whyHans": "「音楽」在这里表示音乐。",
+      "whyHant": "「音楽」在這里表示音樂。"
+    },
+    {
+      "hans": "哪项表示「一边听」？",
+      "hant": "哪項表示「一邊聽」？",
+      "choices": [
+        "聞きながら",
+        "聞くながら",
+        "聞いてながら"
+      ],
+      "answer": 0,
+      "whyHans": "用「ます形去掉ます＋ながら」说同时做两件事。句尾一般是主要动作，两件事通常由同一个人做。",
+      "whyHant": "用「ます形去掉ます＋ながら」說同時做兩件事。句尾一般是主要動作，兩件事通常由同一個人做。"
+    },
+    {
+      "hans": "哪句的意思是「我边听音乐边收拾桌子」？",
+      "hant": "哪句的意思是「我邊聽音樂邊收拾桌子」？",
+      "choices": [
+        "時々、歌いながら洗濯をします。",
+        "音楽を聞きながら、何をしますか。",
+        "音楽を聞きながら机を片付けます。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「音楽を聞きながら机を片付けます。」。",
+      "whyHant": "正確句是「音楽を聞きながら機を片付けます。」。"
+    }
+  ]
+}

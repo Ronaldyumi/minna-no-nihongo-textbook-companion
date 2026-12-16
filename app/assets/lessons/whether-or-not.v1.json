@@ -1,0 +1,63 @@
+{
+  "id": "original-whether-or-not-43",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "この店は日曜日も開いていますか。",
+      "reading": "Kono mise wa nichiyōbi mo aite imasu ka.",
+      "hans": "这家店星期天也开门吗？",
+      "hant": "這家店星期天也開門嗎？"
+    },
+    {
+      "ja": "まだ分からないので、開いているかどうか調べます。",
+      "reading": "Mada wakaranai node, aite iru ka dō ka shirabemasu.",
+      "hans": "我还不知道，查一下它开不开门。",
+      "hant": "我還不知道，查一下它開不開門。"
+    },
+    {
+      "ja": "分かったら、教えてください。",
+      "reading": "Wakattara, oshiete kudasai.",
+      "hans": "知道了请告诉我。",
+      "hant": "知道了請告訴我。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「日曜日」是什么意思？",
+      "hant": "「日曜日」是什么意思？",
+      "choices": [
+        "查询",
+        "打开、开门",
+        "星期日"
+      ],
+      "answer": 2,
+      "whyHans": "「日曜日」在这里是“星期日”。",
+      "whyHant": "「日曜日」在這里是“星期日”。"
+    },
+    {
+      "hans": "哪句表示「查一下它是否还开门」？",
+      "hant": "哪句表示「查一下它是否還開門」？",
+      "choices": [
+        "開いてから調べます",
+        "開いているかどうか調べます",
+        "開いているそうです"
+      ],
+      "answer": 1,
+      "whyHans": "「かどうか」把“是否……”当作「調べます」的内容。",
+      "whyHant": "「かどうか」把“是否……”當作「調べます」的內容。"
+    },
+    {
+      "hans": "哪句的意思是「我还不知道，查一下它开不开门。」？",
+      "hant": "哪句的意思是「我還不知道，查一下它開不開門。」？",
+      "choices": [
+        "分かったら、教えてください。",
+        "まだ分からないので、開いているかどうか調べます。",
+        "この店は日曜日も開いていますか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

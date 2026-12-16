@@ -1,0 +1,63 @@
+{
+  "id": "original-clause-23",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "それはどんな写真ですか。",
+      "reading": "Sore wa donna shashin desu ka.",
+      "hans": "那是张什么样的照片？",
+      "hant": "那是張什么樣的照片？"
+    },
+    {
+      "ja": "昨日、公園で撮った写真です。",
+      "reading": "Kinō, kōen de totta shashin desu.",
+      "hans": "是昨天在公园拍的照片。",
+      "hant": "是昨天在公園拍的照片。"
+    },
+    {
+      "ja": "右に写っている人は姉です。",
+      "reading": "Migi ni utsutte iru hito wa ane desu.",
+      "hans": "照片右边的人是我姐姐。",
+      "hant": "照片右邊的人是我姐姐。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「写真」是什么意思？",
+      "hant": "「寫真」是什么意思？",
+      "choices": [
+        "照片",
+        "右边",
+        "姐姐"
+      ],
+      "answer": 0,
+      "whyHans": "「写真」在这里表示照片。",
+      "whyHant": "「寫真」在這里表示照片。"
+    },
+    {
+      "hans": "哪项是「昨天买的书」？",
+      "hant": "哪項是「昨天買的書」？",
+      "choices": [
+        "昨日買った本",
+        "昨日買ったの本",
+        "昨日買いました本"
+      ],
+      "answer": 0,
+      "whyHans": "动词修饰名词时直接放在名词前面：「昨日買った本」就是「昨天买的书」，中间不加「の」。",
+      "whyHant": "動詞修飾名詞時直接放在名詞前面：「昨日買った本」就是「昨天買的書」，中間不加「の」。"
+    },
+    {
+      "hans": "哪句的意思是「是昨天在公园拍的照片」？",
+      "hant": "哪句的意思是「是昨天在公園拍的照片」？",
+      "choices": [
+        "右に写っている人は姉です。",
+        "それはどんな写真ですか。",
+        "昨日、公園で撮った写真です。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「昨日、公園で撮った写真です。」。",
+      "whyHant": "正確句是「昨日、公園で撮った寫真です。」。"
+    }
+  ]
+}

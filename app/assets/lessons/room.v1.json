@@ -1,0 +1,63 @@
+{
+  "id": "original-room-10",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "部屋に何がありますか。",
+      "reading": "Heya ni nani ga arimasu ka.",
+      "hans": "房间里有什么？",
+      "hant": "房間里有什么？"
+    },
+    {
+      "ja": "机の上に本があります。",
+      "reading": "Tsukue no ue ni hon ga arimasu.",
+      "hans": "桌上有一本书。",
+      "hant": "桌上有一本書。"
+    },
+    {
+      "ja": "机の下に猫がいます。",
+      "reading": "Tsukue no shita ni neko ga imasu.",
+      "hans": "桌下有一只猫。",
+      "hant": "桌下有一只貓。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「机」的读音是什么？",
+      "hant": "「機」的讀音是什么？",
+      "choices": [
+        "へや",
+        "つくえ",
+        "いす"
+      ],
+      "answer": 1,
+      "whyHans": "「机」读「つくえ」。",
+      "whyHant": "「機」讀「つくえ」。"
+    },
+    {
+      "hans": "桌下有猫：「机の下に猫が（　）。」",
+      "hant": "桌下有貓：「機の下に貓が（　）。」",
+      "choices": [
+        "あります",
+        "ですか",
+        "います"
+      ],
+      "answer": 2,
+      "whyHans": "猫是动物，用「います」。",
+      "whyHant": "貓是動物，用「います」。"
+    },
+    {
+      "hans": "哪一句是「桌上有书」？",
+      "hant": "哪一句是「桌上有書」？",
+      "choices": [
+        "机の上に本があります。",
+        "机の下に本があります。",
+        "机の上に犬がいます。"
+      ],
+      "answer": 0,
+      "whyHans": "「上」是上面，书是物品，用「あります」。",
+      "whyHant": "「上」是上面，書是物品，用「あります」。"
+    }
+  ]
+}

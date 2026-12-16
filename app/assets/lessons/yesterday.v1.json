@@ -1,0 +1,63 @@
+{
+  "id": "original-yesterday-08",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "きのう、何をしましたか。",
+      "reading": "Kinō, nani o shimashita ka.",
+      "hans": "你昨天做了什么？",
+      "hant": "你昨天做了什麼？"
+    },
+    {
+      "ja": "図書館で本を読みました。",
+      "reading": "Toshokan de hon o yomimashita.",
+      "hans": "我在图书馆看了书。",
+      "hant": "我在圖書館看了書。"
+    },
+    {
+      "ja": "テレビは見ませんでした。",
+      "reading": "Terebi wa mimasen deshita.",
+      "hans": "电视我没看。",
+      "hant": "電視我沒看。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「図書館」怎么读？",
+      "hant": "「図書館」怎麼讀？",
+      "choices": [
+        "としょしつ",
+        "としょかん",
+        "ほんや"
+      ],
+      "answer": 1,
+      "whyHans": "「図書館」读「としょかん」，意思是图书馆。",
+      "whyHant": "「図書館」讀「としょかん」，意思是圖書館。"
+    },
+    {
+      "hans": "哪一句是「昨天没看电视」？",
+      "hant": "哪一句是「昨天沒看電視」？",
+      "choices": [
+        "きのう、テレビを見ませんでした。",
+        "きのう、テレビを見ました。",
+        "きょう、テレビを見ません。"
+      ],
+      "answer": 0,
+      "whyHans": "「きのう」是昨天；「見ませんでした」是过去的否定。",
+      "whyHant": "「きのう」是昨天；「見ませんでした」是過去的否定。"
+    },
+    {
+      "hans": "昨天在图书馆读了书，怎么说？",
+      "hant": "昨天在圖書館讀了書，怎麼說？",
+      "choices": [
+        "図書館で本を読みませんでした。",
+        "図書館へ行きませんでした。",
+        "図書館で本を読みました。"
+      ],
+      "answer": 2,
+      "whyHans": "「図書館で」说地点，「読みました」表示已经读了。",
+      "whyHant": "「図書館で」說地點，「読みました」表示已經讀了。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "original-starting-trigger-99",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "友達の誘いをきっかけに、読書会に通い始めました。",
+      "reading": "Tomodachi no sasoi o kikkake ni, dokushokai ni kayoi hajimemashita.",
+      "hans": "因为朋友的一次邀请，我开始定期参加读书会。",
+      "hant": "因為朋友的一次邀請，我開始定期參加讀書會。"
+    },
+    {
+      "ja": "普段はどんな作品を読みますか。",
+      "reading": "Fudan wa donna sakuhin o yomimasu ka.",
+      "hans": "平时你们读什么样的作品？",
+      "hant": "平時你們讀什么樣的作品？"
+    },
+    {
+      "ja": "今月は短い小説を二冊読みます。",
+      "reading": "Kongetsu wa mijikai shōsetsu o nisatsu yomimasu.",
+      "hans": "这个月我们读两本短篇小说。",
+      "hant": "這個月我們讀兩本短篇小說。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「誘い」在本课是什么意思？",
+      "hant": "「誘い」在本課是什么意思？",
+      "choices": [
+        "读书会",
+        "小说",
+        "邀请"
+      ],
+      "answer": 2,
+      "whyHans": "「誘い」是“邀请”。",
+      "whyHant": "「誘い」是“邀請”。"
+    },
+    {
+      "hans": "哪项表示「以搬家为契机」？",
+      "hant": "哪項表示「以搬家為契機」？",
+      "choices": [
+        "引っ越しに関して",
+        "引っ越しによると",
+        "引っ越しをきっかけに"
+      ],
+      "answer": 2,
+      "whyHans": "「をきっかけに」说明变化是从什么事情开始的。",
+      "whyHant": "「をきっかけに」說明變化是從什么事情開始的。"
+    },
+    {
+      "hans": "哪句的意思是「这个月我们读两本短篇小说。」？",
+      "hant": "哪句的意思是「這個月我們讀兩本短篇小說。」？",
+      "choices": [
+        "普段はどんな作品を読みますか。",
+        "今月は短い小説を二冊読みます。",
+        "友達の誘いをきっかけに、読書会に通い始めました。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应最后一句会话。",
+      "whyHant": "這句話對應最后一句會話。"
+    }
+  ]
+}

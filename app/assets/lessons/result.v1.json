@@ -1,0 +1,63 @@
+{
+  "id": "original-result-85",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "通学の道を変えてみましたか。",
+      "reading": "Tsūgaku no michi o kaete mimashita ka.",
+      "hans": "你试过换一条上学的路吗？",
+      "hant": "你試過換一條上學的路嗎？"
+    },
+    {
+      "ja": "二つの道を歩いてみた結果、川沿いの道のほうが早く着きました。",
+      "reading": "Futatsu no michi o aruite mita kekka, kawazoi no michi no hō ga hayaku tsukimashita.",
+      "hans": "比较走过两条路之后，我发现沿河走到得更早。",
+      "hant": "比較走過兩條路之后，我發現沿河走到得更早。"
+    },
+    {
+      "ja": "雨の日は、もう一つの道も試してみます。",
+      "reading": "Ame no hi wa, mō hitotsu no michi mo tameshite mimasu.",
+      "hans": "下雨天我也会再试试另一条路。",
+      "hant": "下雨天我也會再試試另一條路。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「結果」是什么意思？",
+      "hant": "「結果」是什么意思？",
+      "choices": [
+        "结果",
+        "上学",
+        "沿河"
+      ],
+      "answer": 0,
+      "whyHans": "「結果」表示结果。",
+      "whyHant": "「結果」表示結果。"
+    },
+    {
+      "hans": "哪句说明「试过之后，发现这个办法更快」？",
+      "hant": "哪句說明「試過之后，發現這個辦法更快」？",
+      "choices": [
+        "この方法を試す前に、速さを調べます",
+        "試した結果、この方法のほうが速いと分かりました",
+        "この方法を試してから、速さを調べる予定です"
+      ],
+      "answer": 1,
+      "whyHans": "动词た形接「結果」，说明做过某事后实际出现的结果。这不表示别人照做也一定有同样的结果。",
+      "whyHant": "動詞た形接「結果」，說明做過某事后實際出現的結果。這不表示別人照做也一定有同樣的結果。"
+    },
+    {
+      "hans": "哪句的意思是「比较走过两条路之后，我发现沿河走到得更早」？",
+      "hant": "哪句的意思是「比較走過兩條路之后，我發現沿河走到得更早」？",
+      "choices": [
+        "雨の日は、もう一つの道も試してみます。",
+        "通学の道を変えてみましたか。",
+        "二つの道を歩いてみた結果、川沿いの道のほうが早く着きました。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「二つの道を歩いてみた結果、川沿いの道のほうが早く着きました。」。",
+      "whyHant": "正確句是「二つの道を歩いてみた結果、川沿いの道のほうが早く著きました。」。"
+    }
+  ]
+}

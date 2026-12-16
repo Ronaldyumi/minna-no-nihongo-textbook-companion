@@ -1,0 +1,63 @@
+{
+  "id": "original-experience-18",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "京都へ行ったことがありますか。",
+      "reading": "Kyōto e itta koto ga arimasu ka.",
+      "hans": "你去过京都吗？",
+      "hant": "你去過京都嗎？"
+    },
+    {
+      "ja": "はい、一度行ったことがあります。",
+      "reading": "Hai, ichido itta koto ga arimasu.",
+      "hans": "是的，去过一次。",
+      "hant": "是的，去過一次。"
+    },
+    {
+      "ja": "大阪へは行ったことがありません。",
+      "reading": "Ōsaka e wa itta koto ga arimasen.",
+      "hans": "大阪我没去过。",
+      "hant": "大阪我沒去過。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「一度」是什么意思？",
+      "hant": "「一度」是什么意思？",
+      "choices": [
+        "一次",
+        "一点钟",
+        "一周"
+      ],
+      "answer": 0,
+      "whyHans": "「一度」表示一次。",
+      "whyHant": "「一度」表示一次。"
+    },
+    {
+      "hans": "「去过京都」用哪种形式？",
+      "hant": "「去過京都」用哪種形式？",
+      "choices": [
+        "京都へ行くことがあります。",
+        "京都へ行ったことがあります。",
+        "京都へ行きたいです。"
+      ],
+      "answer": 1,
+      "whyHans": "表示经历时，「ことがある」前用た形「行った」。",
+      "whyHant": "表示經歷時，「ことがある」前用た形「行った」。"
+    },
+    {
+      "hans": "「我没吃过乌冬面」怎么说？",
+      "hant": "「我沒吃過烏冬面」怎么說？",
+      "choices": [
+        "うどんを食べました。",
+        "うどんを食べたことがあります。",
+        "うどんを食べたことがありません。"
+      ],
+      "answer": 2,
+      "whyHans": "「ことがありません」否定这种经历。",
+      "whyHant": "「ことがありません」否定這種經歷。"
+    }
+  ]
+}

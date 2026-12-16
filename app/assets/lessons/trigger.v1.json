@@ -1,0 +1,63 @@
+{
+  "id": "original-trigger-25",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "このボタンは何ですか。",
+      "reading": "Kono botan wa nan desu ka.",
+      "hans": "这个按钮是做什么的？",
+      "hant": "這個按鈕是做什么的？"
+    },
+    {
+      "ja": "押すと、地図が出ます。",
+      "reading": "Osu to, chizu ga demasu.",
+      "hans": "一按就显示地图。",
+      "hant": "一按就顯示地圖。"
+    },
+    {
+      "ja": "下のボタンを押すと、音が止まります。",
+      "reading": "Shita no botan o osu to, oto ga tomarimasu.",
+      "hans": "按下面的按钮，声音就停了。",
+      "hant": "按下面的按鈕，聲音就停了。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「押す」是什么意思？",
+      "hant": "「押す」是什么意思？",
+      "choices": [
+        "按",
+        "地图",
+        "声音"
+      ],
+      "answer": 0,
+      "whyHans": "「押す」在这里表示按。",
+      "whyHant": "「押す」在這里表示按。"
+    },
+    {
+      "hans": "哪项表示「一按就」？",
+      "hant": "哪項表示「一按就」？",
+      "choices": [
+        "押すと",
+        "押しても",
+        "押すまで"
+      ],
+      "answer": 0,
+      "whyHans": "「辞书形＋と」可描述一做某事就发生的结果，常用于设备说明。",
+      "whyHant": "「辭書形＋と」可描述一做某事就發生的結果，常用于設備說明。"
+    },
+    {
+      "hans": "哪句的意思是「一按就显示地图」？",
+      "hant": "哪句的意思是「一按就顯示地圖」？",
+      "choices": [
+        "下のボタンを押すと、音が止まります。",
+        "このボタンは何ですか。",
+        "押すと、地図が出ます。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「押すと、地図が出ます。」。",
+      "whyHant": "正確句是「押すと、地図が出ます。」。"
+    }
+  ]
+}

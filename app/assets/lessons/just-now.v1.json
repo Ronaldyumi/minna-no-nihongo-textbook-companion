@@ -1,0 +1,63 @@
+{
+  "id": "original-just-now-81",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "注文のことで店に電話できましたか。",
+      "reading": "Chūmon no koto de mise ni denwa dekimashita ka.",
+      "hans": "你给店里打电话问过订单了吗？",
+      "hant": "你給店里打電話問過訂單了嗎？"
+    },
+    {
+      "ja": "はい、今電話を切ったところです。",
+      "reading": "Hai, ima denwa o kitta tokoro desu.",
+      "hans": "打过了，刚挂电话。",
+      "hant": "打過了，剛掛電話。"
+    },
+    {
+      "ja": "それなら、今聞いた内容を教えてください。",
+      "reading": "Sore nara, ima kiita naiyō o oshiete kudasai.",
+      "hans": "那请告诉我刚才问到的情况。",
+      "hant": "那請告訴我剛才問到的情況。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「電話」是什么意思？",
+      "hant": "「電話」是什么意思？",
+      "choices": [
+        "内容",
+        "切断；挂电话",
+        "电话"
+      ],
+      "answer": 2,
+      "whyHans": "「電話」在这里是“电话”。",
+      "whyHant": "「電話」在這里是“電話”。"
+    },
+    {
+      "hans": "「我刚挂电话」怎么说？",
+      "hant": "「我剛掛電話」怎么說？",
+      "choices": [
+        "電話を切るところです",
+        "電話をかけているところです",
+        "電話を切ったところです"
+      ],
+      "answer": 2,
+      "whyHans": "用过去形「切った」加「ところです」，说的是动作刚完成。",
+      "whyHant": "用過去形「切った」加「ところです」，說的是動作剛完成。"
+    },
+    {
+      "hans": "哪句的意思是「打过了，刚挂电话。」？",
+      "hant": "哪句的意思是「打過了，剛掛電話。」？",
+      "choices": [
+        "それなら、今聞いた内容を教えてください。",
+        "はい、今電話を切ったところです。",
+        "注文のことで店に電話できましたか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

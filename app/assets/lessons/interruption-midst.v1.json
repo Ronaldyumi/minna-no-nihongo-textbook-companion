@@ -1,0 +1,63 @@
+{
+  "id": "original-interruption-midst-75",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "打ち合わせの最中に、携帯電話が鳴りました。",
+      "reading": "Uchiawase no saichū ni, keitai denwa ga narimashita.",
+      "hans": "正开会时，手机响了。",
+      "hant": "正開會時，手機響了。"
+    },
+    {
+      "ja": "大事な電話だったんですか。",
+      "reading": "Daiji na denwa dattan desu ka.",
+      "hans": "是个重要的电话吗？",
+      "hant": "是個重要的電話嗎？"
+    },
+    {
+      "ja": "いいえ、休憩になってからかけ直しました。",
+      "reading": "Iie, kyūkei ni natte kara kakenaoshimashita.",
+      "hans": "不是，我等到休息时才回了电话。",
+      "hant": "不是，我等到休息時才回了電話。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「打ち合わせ」是什么意思？",
+      "hant": "「打ち合わせ」是什么意思？",
+      "choices": [
+        "正进行到一半",
+        "碰头会；事前商量",
+        "休息"
+      ],
+      "answer": 1,
+      "whyHans": "「打ち合わせ」在这里是“碰头会；事前商量”。",
+      "whyHant": "「打ち合わせ」在這里是“碰頭會；事前商量”。"
+    },
+    {
+      "hans": "哪项最明确地强调「正开着会时」？",
+      "hant": "哪項最明確地強調「正開著會時」？",
+      "choices": [
+        "会議の前に",
+        "会議のあとで",
+        "会議の最中に"
+      ],
+      "answer": 2,
+      "whyHans": "「会議の最中に」强调当时会议正在进行。",
+      "whyHant": "「會議の最中に」強調當時會議正在進行。"
+    },
+    {
+      "hans": "哪句的意思是「正开会时，手机响了。」？",
+      "hant": "哪句的意思是「正開會時，手機響了。」？",
+      "choices": [
+        "いいえ、休憩になってからかけ直しました。",
+        "大事な電話だったんですか。",
+        "打ち合わせの最中に、携帯電話が鳴りました。"
+      ],
+      "answer": 2,
+      "whyHans": "这句话对应例句中的意思。",
+      "whyHant": "這句話對應例句中的意思。"
+    }
+  ]
+}

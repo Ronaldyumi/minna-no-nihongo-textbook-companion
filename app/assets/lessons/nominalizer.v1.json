@@ -1,0 +1,63 @@
+{
+  "id": "original-nominalizer-40",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "休みの日は何をするのが好きですか。",
+      "reading": "Yasumi no hi wa nani o suru no ga suki desu ka.",
+      "hans": "休息日你喜欢做什么？",
+      "hant": "休息日你喜歡做什么？"
+    },
+    {
+      "ja": "公園で花の写真を撮るのが好きです。",
+      "reading": "Kōen de hana no shashin o toru no ga suki desu.",
+      "hans": "我喜欢在公园给花拍照。",
+      "hant": "我喜歡在公園給花拍照。"
+    },
+    {
+      "ja": "私は人の前で歌うのが苦手です。",
+      "reading": "Watashi wa hito no mae de utau no ga nigate desu.",
+      "hans": "我不擅长在人前唱歌。",
+      "hant": "我不擅長在人前唱歌。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「写真」是什么意思？",
+      "hant": "「寫真」是什么意思？",
+      "choices": [
+        "不擅长",
+        "照片",
+        "唱歌"
+      ],
+      "answer": 1,
+      "whyHans": "「写真」在这里是“照片”。",
+      "whyHant": "「寫真」在這里是“照片”。"
+    },
+    {
+      "hans": "哪句是「我喜欢唱歌」？",
+      "hant": "哪句是「我喜歡唱歌」？",
+      "choices": [
+        "歌うのが好きです",
+        "歌うのが苦手です",
+        "歌いました"
+      ],
+      "answer": 0,
+      "whyHans": "「歌うの」指唱歌这件事，后面用「が好きです」表示喜欢。",
+      "whyHant": "「歌うの」指唱歌這件事，后面用「が好きです」表示喜歡。"
+    },
+    {
+      "hans": "哪句的意思是「我喜欢在公园给花拍照。」？",
+      "hant": "哪句的意思是「我喜歡在公園給花拍照。」？",
+      "choices": [
+        "私は人の前で歌うのが苦手です。",
+        "公園で花の写真を撮るのが好きです。",
+        "休みの日は何をするのが好きですか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

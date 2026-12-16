@@ -1,0 +1,63 @@
+{
+  "id": "original-interval-87",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "ベランダの温度をどうやって調べますか。",
+      "reading": "Beranda no ondo o dō yatte shirabemasu ka.",
+      "hans": "你怎么测阳台上的温度？",
+      "hant": "你怎么測陽臺上的溫度？"
+    },
+    {
+      "ja": "一時間ごとに温度を測って、ノートに書きます。",
+      "reading": "Ichijikan goto ni ondo o hakatte, nōto ni kakimasu.",
+      "hans": "每隔一小时测一次温度，记在本子上。",
+      "hant": "每隔一小時測一次溫度，記在本子上。"
+    },
+    {
+      "ja": "夕方の分も忘れずに記録します。",
+      "reading": "Yūgata no bun mo wasurezu ni kiroku shimasu.",
+      "hans": "傍晚那次也记下来，别漏了。",
+      "hant": "傍晚那次也記下來，別漏了。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「温度」是什么意思？",
+      "hant": "「溫度」是什么意思？",
+      "choices": [
+        "测量",
+        "记录",
+        "温度"
+      ],
+      "answer": 2,
+      "whyHans": "「温度」表示温度。",
+      "whyHant": "「溫度」表示溫度。"
+    },
+    {
+      "hans": "哪项表示「每隔两小时检查一次」？",
+      "hant": "哪項表示「每隔兩小時檢查一次」？",
+      "choices": [
+        "二時間ごとに確認します",
+        "二時間だけ確認を続けます",
+        "二時間前に一度だけ確認します"
+      ],
+      "answer": 0,
+      "whyHans": "「数量＋ごとに」可以标出间隔。「一時間ごとに確認する」不是一直查看，而是每隔一小时查看一次。",
+      "whyHant": "「數量＋ごとに」可以標出間隔。「一時間ごとに確認する」不是一直查看，而是每隔一小時查看一次。"
+    },
+    {
+      "hans": "哪句的意思是「每隔一小时测一次温度，记在本子上」？",
+      "hant": "哪句的意思是「每隔一小時測一次溫度，記在本子上」？",
+      "choices": [
+        "ベランダの温度をどうやって調べますか。",
+        "一時間ごとに温度を測って、ノートに書きます。",
+        "夕方の分も忘れずに記録します。"
+      ],
+      "answer": 1,
+      "whyHans": "正确句是「一時間ごとに温度を測って、ノートに書きます。」。",
+      "whyHant": "正確句是「一時間ごとに溫度を測って、ノートに書きます。」。"
+    }
+  ]
+}

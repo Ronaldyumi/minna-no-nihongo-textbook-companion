@@ -1,0 +1,63 @@
+{
+  "id": "original-not-only-but-also-64",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "この店ではパンだけでなく、自家製のジャムも売っています。",
+      "reading": "Kono mise de wa pan dake de naku, jikasei no jamu mo utte imasu.",
+      "hans": "这家店不只卖面包，还卖自制果酱。",
+      "hant": "這家店不只賣面包，還賣自制果醬。"
+    },
+    {
+      "ja": "では、パンとジャムを一つずつ買います。",
+      "reading": "Dewa, pan to jamu o hitotsu zutsu kaimasu.",
+      "hans": "那我就各买一份面包和果酱。",
+      "hant": "那我就各買一份面包和果醬。"
+    },
+    {
+      "ja": "ジャムは入口の近くにありますよ。",
+      "reading": "Jamu wa iriguchi no chikaku ni arimasu yo.",
+      "hans": "果酱在入口附近。",
+      "hant": "果醬在入口附近。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「自家製」是什么意思？",
+      "hant": "「自家製」是什么意思？",
+      "choices": [
+        "入口",
+        "自制的",
+        "售卖"
+      ],
+      "answer": 1,
+      "whyHans": "「自家製」在这里是“自制的”。",
+      "whyHant": "「自家製」在這里是“自制的”。"
+    },
+    {
+      "hans": "哪句说明既卖面包也卖果酱？",
+      "hant": "哪句說明既賣面包也賣果醬？",
+      "choices": [
+        "パンだけを売っています",
+        "パンだけでなく、ジャムも売っています",
+        "今日はジャムを売っていません"
+      ],
+      "answer": 1,
+      "whyHans": "「Aだけでなく、Bも」表示 A 和 B 两项都成立。",
+      "whyHant": "「Aだけでなく、Bも」表示 A 和 B 兩項都成立。"
+    },
+    {
+      "hans": "哪句的意思是「这家店不只卖面包，还卖自制果酱。」？",
+      "hant": "哪句的意思是「這家店不只賣面包，還賣自制果醬。」？",
+      "choices": [
+        "ジャムは入口の近くにありますよ。",
+        "では、パンとジャムを一つずつ買います。",
+        "この店ではパンだけでなく、自家製のジャムも売っています。"
+      ],
+      "answer": 2,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

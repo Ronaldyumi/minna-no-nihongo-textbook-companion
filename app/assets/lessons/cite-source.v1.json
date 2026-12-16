@@ -1,0 +1,63 @@
+{
+  "id": "original-cite-source-97",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "館内のお知らせによると、展示室は来週から閉まるそうです。",
+      "reading": "Kannai no oshirase ni yoru to, tenjishitsu wa raishū kara shimaru sō desu.",
+      "hans": "根据馆内通知，展厅下周起关闭。",
+      "hant": "根據館內通知，展廳下周起關閉。"
+    },
+    {
+      "ja": "それなら、今週中に見に行きます。",
+      "reading": "Sore nara, konshūjū ni mi ni ikimasu.",
+      "hans": "那我这周内去看。",
+      "hant": "那我這周內去看。"
+    },
+    {
+      "ja": "念のため、入口で開館時間も聞きましょう。",
+      "reading": "Nen no tame, iriguchi de kaikan jikan mo kikimashō.",
+      "hans": "保险起见，我们在入口也问一下开放时间吧。",
+      "hant": "保險起見，我們在入口也問一下開放時間吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「館内」在本课是什么意思？",
+      "hant": "「館內」在本課是什么意思？",
+      "choices": [
+        "展厅",
+        "场馆开放时间",
+        "馆内"
+      ],
+      "answer": 2,
+      "whyHans": "「館内」是“馆内”。",
+      "whyHant": "「館內」是“館內”。"
+    },
+    {
+      "hans": "要说「据车站公告」，用哪项？",
+      "hant": "要說「據車站公告」，用哪項？",
+      "choices": [
+        "駅の案内のために",
+        "駅の案内にとって",
+        "駅の案内によると"
+      ],
+      "answer": 2,
+      "whyHans": "「によると」引出信息来源。",
+      "whyHant": "「によると」引出信息來源。"
+    },
+    {
+      "hans": "哪句的意思是「保险起见，我们在入口也问一下开放时间吧。」？",
+      "hant": "哪句的意思是「保險起見，我們在入口也問一下開放時間吧。」？",
+      "choices": [
+        "それなら、今週中に見に行きます。",
+        "念のため、入口で開館時間も聞きましょう。",
+        "館内のお知らせによると、展示室は来週から閉まるそうです。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应最后一句会话。",
+      "whyHant": "這句話對應最后一句會話。"
+    }
+  ]
+}

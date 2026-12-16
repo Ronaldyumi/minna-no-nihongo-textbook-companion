@@ -1,0 +1,63 @@
+{
+  "id": "original-ongoing-16",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "今、何をしていますか。",
+      "reading": "Ima, nani o shite imasu ka.",
+      "hans": "你现在在做什么？",
+      "hant": "你現在在做什么？"
+    },
+    {
+      "ja": "宿題をしています。",
+      "reading": "Shukudai o shite imasu.",
+      "hans": "我正在做作业。",
+      "hant": "我正在做作業。"
+    },
+    {
+      "ja": "弟は手紙を書いています。",
+      "reading": "Otōto wa tegami o kaite imasu.",
+      "hans": "我弟弟正在写信。",
+      "hant": "我弟弟正在寫信。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「手紙」在日语中是什么意思？",
+      "hant": "「手紙」在日語中是什么意思？",
+      "choices": [
+        "卫生纸",
+        "书信",
+        "作业"
+      ],
+      "answer": 1,
+      "whyHans": "日语「手紙」是书信，不是中文的手纸。",
+      "whyHant": "日語「手紙」是書信，不是中文的手紙。"
+    },
+    {
+      "hans": "「書きます」变成「正在写」应说什么？",
+      "hant": "「書きます」變成「正在寫」應說什么？",
+      "choices": [
+        "書きています",
+        "書きました",
+        "書いています"
+      ],
+      "answer": 2,
+      "whyHans": "「書く」的て形是「書いて」。",
+      "whyHant": "「書く」的て形是「書いて」。"
+    },
+    {
+      "hans": "对方问你现在在做什么。你在做作业，选哪句？",
+      "hant": "對方問你現在在做什么。你在做作業，選哪句？",
+      "choices": [
+        "宿題をしています。",
+        "昨日、宿題をしました。",
+        "宿題をしませんでした。"
+      ],
+      "answer": 0,
+      "whyHans": "「しています」在这个问题里说明动作正在进行。",
+      "whyHant": "「しています」在這個問題里說明動作正在進行。"
+    }
+  ]
+}

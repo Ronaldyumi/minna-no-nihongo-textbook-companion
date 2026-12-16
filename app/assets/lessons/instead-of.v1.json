@@ -1,0 +1,63 @@
+{
+  "id": "original-instead-of-92",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "バターが足りませんが、このお菓子は作れますか。",
+      "reading": "Batā ga tarimasen ga, kono okashi wa tsukuremasu ka.",
+      "hans": "黄油不够，还能做这种点心吗？",
+      "hant": "黃油不夠，還能做這種點心嗎？"
+    },
+    {
+      "ja": "このお菓子なら、バターの代わりに油を使えます。",
+      "reading": "Kono okashi nara, batā no kawari ni abura o tsukaemasu.",
+      "hans": "做这种点心的话，可以用油代替黄油。",
+      "hant": "做這種點心的話，可以用油代替黃油。"
+    },
+    {
+      "ja": "では、まず少しだけ作ってみます。",
+      "reading": "Dewa, mazu sukoshi dake tsukutte mimasu.",
+      "hans": "那我先做一点试试看。",
+      "hant": "那我先做一點試試看。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「油」是什么意思？",
+      "hant": "「油」是什么意思？",
+      "choices": [
+        "足够",
+        "油",
+        "材料"
+      ],
+      "answer": 1,
+      "whyHans": "这里指油。",
+      "whyHant": "這里指油。"
+    },
+    {
+      "hans": "哪句表示「用茶代替咖啡」？",
+      "hant": "哪句表示「用茶代替咖啡」？",
+      "choices": [
+        "コーヒーの代わりにお茶を出します",
+        "コーヒーに加えてお茶を出します",
+        "コーヒーとお茶を両方出します"
+      ],
+      "answer": 0,
+      "whyHans": "「の代わりに」表示用茶替代咖啡，而不是两种都供应。",
+      "whyHant": "「の代わりに」表示用茶替代咖啡，而不是兩種都供應。"
+    },
+    {
+      "hans": "哪句的意思是「做这种点心的话，可以用油代替黄油。」？",
+      "hant": "哪句的意思是「做這種點心的話，可以用油代替黃油。」？",
+      "choices": [
+        "では、まず少しだけ作ってみます。",
+        "このお菓子なら、バターの代わりに油を使えます。",
+        "バターが足りませんが、このお菓子は作れますか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句对应题干的意思。",
+      "whyHant": "這句對應題干的意思。"
+    }
+  ]
+}

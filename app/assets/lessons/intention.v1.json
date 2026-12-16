@@ -1,0 +1,63 @@
+{
+  "id": "original-intention-19",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "来週、何をするつもりですか。",
+      "reading": "Raishū, nani o suru tsumori desu ka.",
+      "hans": "下周你打算做什么？",
+      "hant": "下周你打算做什么？"
+    },
+    {
+      "ja": "日曜日に部屋を掃除するつもりです。",
+      "reading": "Nichiyōbi ni heya o sōji suru tsumori desu.",
+      "hans": "我打算周日打扫房间。",
+      "hant": "我打算周日打掃房間。"
+    },
+    {
+      "ja": "日曜日は出かけないつもりです。",
+      "reading": "Nichiyōbi wa dekakenai tsumori desu.",
+      "hans": "星期日我打算不出门。",
+      "hant": "星期日我打算不出門。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「来週」是哪段时间？",
+      "hant": "「來週」是哪段時間？",
+      "choices": [
+        "下周",
+        "上周",
+        "下个月"
+      ],
+      "answer": 0,
+      "whyHans": "「来週」表示下周。",
+      "whyHant": "「來週」表示下周。"
+    },
+    {
+      "hans": "「打算去」用哪一种形式？",
+      "hant": "「打算去」用哪一種形式？",
+      "choices": [
+        "行きますつもりです",
+        "行くつもりです",
+        "行ったつもりです"
+      ],
+      "answer": 1,
+      "whyHans": "计划做某事用辞书形「行く」接「つもりです」。",
+      "whyHant": "計劃做某事用辭書形「行く」接「つもりです」。"
+    },
+    {
+      "hans": "哪句是「这次打算不坐汽车去」？",
+      "hant": "哪句是「這次打算不坐汽車去」？",
+      "choices": [
+        "今回は車で行くつもりです。",
+        "今回は車では行きました。",
+        "今回は車では行かないつもりです。"
+      ],
+      "answer": 2,
+      "whyHans": "「行かない」加「つもりです」说明打算不这样去。",
+      "whyHant": "「行かない」加「つもりです」說明打算不這樣去。"
+    }
+  ]
+}

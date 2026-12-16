@@ -1,0 +1,63 @@
+{
+  "id": "original-conditional-27",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "明日、雨が降ったらどうしますか。",
+      "reading": "Ashita, ame ga futtara dō shimasu ka.",
+      "hans": "明天如果下雨，你怎么办？",
+      "hant": "明天如果下雨，你怎么辦？"
+    },
+    {
+      "ja": "雨が降ったら、家で料理をします。",
+      "reading": "Ame ga futtara, ie de ryōri o shimasu.",
+      "hans": "如果下雨，我就在家做饭。",
+      "hant": "如果下雨，我就在家做飯。"
+    },
+    {
+      "ja": "晴れたら、自転車で出かけます。",
+      "reading": "Haretara, jitensha de dekakemasu.",
+      "hans": "如果放晴，我就骑自行车出去。",
+      "hant": "如果放晴，我就騎自行車出去。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「雨」是什么意思？",
+      "hant": "「雨」是什么意思？",
+      "choices": [
+        "雨",
+        "做饭；菜肴",
+        "自行车"
+      ],
+      "answer": 0,
+      "whyHans": "「雨」在这里表示雨。",
+      "whyHant": "「雨」在這里表示雨。"
+    },
+    {
+      "hans": "「如果下雨」用哪项？",
+      "hant": "「如果下雨」用哪項？",
+      "choices": [
+        "降ったら",
+        "降るら",
+        "降りますら"
+      ],
+      "answer": 0,
+      "whyHans": "用动词た形加「ら」表示「如果……」或「……之后」。",
+      "whyHant": "用動詞た形加「ら」表示「如果……」或「……之后」。"
+    },
+    {
+      "hans": "哪句的意思是「如果下雨，我就在家做饭」？",
+      "hant": "哪句的意思是「如果下雨，我就在家做飯」？",
+      "choices": [
+        "晴れたら、自転車で出かけます。",
+        "明日、雨が降ったらどうしますか。",
+        "雨が降ったら、家で料理をします。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「雨が降ったら、家で料理をします。」。",
+      "whyHant": "正確句是「雨が降ったら、家で料理をします。」。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "original-occasional-event-78",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "仕事が長引くと、終バスに間に合わないことがあります。",
+      "reading": "Shigoto ga nagabiku to, shū basu ni maniawanai koto ga arimasu.",
+      "hans": "工作拖得太晚时，我有时赶不上末班公交。",
+      "hant": "工作拖得太晚時，我有時趕不上末班公交。"
+    },
+    {
+      "ja": "そのときはどうやって帰りますか。",
+      "reading": "Sono toki wa dō yatte kaerimasu ka.",
+      "hans": "那种时候你怎么回家？",
+      "hant": "那種時候你怎么回家？"
+    },
+    {
+      "ja": "駅前からタクシーに乗ります。",
+      "reading": "Ekimae kara takushī ni norimasu.",
+      "hans": "我从车站前坐出租车。",
+      "hant": "我從車站前坐出租車。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「長引く」是什么意思？",
+      "hant": "「長引く」是什么意思？",
+      "choices": [
+        "末班公交车",
+        "拖长；久拖不完",
+        "车站前"
+      ],
+      "answer": 1,
+      "whyHans": "「長引く」在这里是“拖长；久拖不完”。",
+      "whyHant": "「長引く」在這里是“拖長；久拖不完”。"
+    },
+    {
+      "hans": "哪句表示「有时会忘带钥匙」，不是「曾经忘带过」？",
+      "hant": "哪句表示「有時會忘帶鑰匙」，不是「曾經忘帶過」？",
+      "choices": [
+        "鍵を忘れたことがあります。",
+        "鍵を忘れることがあります。",
+        "鍵を忘れないようにします。"
+      ],
+      "answer": 1,
+      "whyHans": "「忘れる」是非过去形，表示反复中偶尔会忘。",
+      "whyHant": "「忘れる」是非過去形，表示反復中偶爾會忘。"
+    },
+    {
+      "hans": "哪句的意思是「工作拖得太晚时，我有时赶不上末班公交。」？",
+      "hant": "哪句的意思是「工作拖得太晚時，我有時趕不上末班公交。」？",
+      "choices": [
+        "駅前からタクシーに乗ります。",
+        "そのときはどうやって帰りますか。",
+        "仕事が長引くと、終バスに間に合わないことがあります。"
+      ],
+      "answer": 2,
+      "whyHans": "这句话对应例句中的意思。",
+      "whyHant": "這句話對應例句中的意思。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "original-near-miss-80",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "あれ、降りる駅はここですか。",
+      "reading": "Are, oriru eki wa koko desu ka.",
+      "hans": "咦，要下车的站是这里吗？",
+      "hant": "咦，要下車的站是這里嗎？"
+    },
+    {
+      "ja": "いいえ、私たちは次の駅で降ります。",
+      "reading": "Iie, watashitachi wa tsugi no eki de orimasu.",
+      "hans": "不是，我们在下一站下车。",
+      "hant": "不是，我們在下一站下車。"
+    },
+    {
+      "ja": "助かりました。もう少しでここで降りるところでした。",
+      "reading": "Tasukarimashita. Mō sukoshi de koko de oriru tokoro deshita.",
+      "hans": "帮大忙了。我差一点就在这里下车了。",
+      "hant": "幫大忙了。我差一點就在這里下車了。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「降りる」是什么意思？",
+      "hant": "「降りる」是什么意思？",
+      "choices": [
+        "下一、接下来",
+        "下车",
+        "得到帮助、幸免于难"
+      ],
+      "answer": 1,
+      "whyHans": "「降りる」在这里是“下车”。",
+      "whyHant": "「降りる」在這里是“下車”。"
+    },
+    {
+      "hans": "哪句表示「差点下车，但没下」？",
+      "hant": "哪句表示「差點下車，但沒下」？",
+      "choices": [
+        "駅で降りました",
+        "もう少しで降りるところでした",
+        "次の駅で降ります"
+      ],
+      "answer": 1,
+      "whyHans": "在这组句子中，「もう少しで～ところでした」才表示险些发生。",
+      "whyHant": "在這組句子中，「もう少しで～ところでした」才表示險些發生。"
+    },
+    {
+      "hans": "哪句的意思是「帮大忙了。我差一点就在这里下车了。」？",
+      "hant": "哪句的意思是「幫大忙了。我差一點就在這里下車了。」？",
+      "choices": [
+        "助かりました。もう少しでここで降りるところでした。",
+        "いいえ、私たちは次の駅で降ります。",
+        "あれ、降りる駅はここですか。"
+      ],
+      "answer": 0,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

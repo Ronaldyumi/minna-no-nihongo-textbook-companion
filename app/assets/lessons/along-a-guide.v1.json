@@ -1,0 +1,63 @@
+{
+  "id": "original-along-a-guide-93",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "展示室の受付はどこにありますか。",
+      "reading": "Tenjishitsu no uketsuke wa doko ni arimasu ka.",
+      "hans": "展厅的接待处在哪里？",
+      "hant": "展廳的接待處在哪里？"
+    },
+    {
+      "ja": "床の青い線に沿って進むと、右にあります。",
+      "reading": "Yuka no aoi sen ni sotte susumu to, migi ni arimasu.",
+      "hans": "沿地上的蓝线往前走，就在右手边。",
+      "hant": "沿地上的藍線往前走，就在右手邊。"
+    },
+    {
+      "ja": "青い線ですね。案内してくれて助かりました。",
+      "reading": "Aoi sen desu ne. Annai shite kurete tasukarimashita.",
+      "hans": "是蓝线对吧？谢谢你指路。",
+      "hant": "是藍線對吧？謝謝你指路。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「床」是什么意思？",
+      "hant": "「床」是什么意思？",
+      "choices": [
+        "线",
+        "地板",
+        "前进"
+      ],
+      "answer": 1,
+      "whyHans": "这里指地板。",
+      "whyHant": "這里指地板。"
+    },
+    {
+      "hans": "哪项表示「沿着河边走」？",
+      "hant": "哪項表示「沿著河邊走」？",
+      "choices": [
+        "川に代わって歩きます",
+        "川に沿って歩きます",
+        "川について歩きます"
+      ],
+      "answer": 1,
+      "whyHans": "「川に沿って」是沿着河流的走向。",
+      "whyHant": "「川に沿って」是沿著河流的走向。"
+    },
+    {
+      "hans": "哪句的意思是「沿地上的蓝线往前走，就在右手边。」？",
+      "hant": "哪句的意思是「沿地上的藍線往前走，就在右手邊。」？",
+      "choices": [
+        "青い線ですね。案内してくれて助かりました。",
+        "床の青い線に沿って進むと、右にあります。",
+        "展示室の受付はどこにありますか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句对应题干的意思。",
+      "whyHant": "這句對應題干的意思。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "original-even-if-62",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "来週は仕事が忙しくなりそうですか。",
+      "reading": "Raishū wa shigoto ga isogashiku narisō desu ka.",
+      "hans": "下周工作看起来会忙起来吗？",
+      "hant": "下周工作看起來會忙起來嗎？"
+    },
+    {
+      "ja": "ええ。でも、忙しくても毎晩連絡します。",
+      "reading": "Ē. Demo, isogashikutemo maiban renraku shimasu.",
+      "hans": "会。不过即使忙，我每天晚上也会联系。",
+      "hant": "會。不過即使忙，我每天晚上也會聯系。"
+    },
+    {
+      "ja": "短いメッセージで大丈夫ですよ。",
+      "reading": "Mijikai messēji de daijōbu desu yo.",
+      "hans": "发条简短的消息就行。",
+      "hant": "發條簡短的消息就行。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「来週」是什么意思？",
+      "hant": "「來週」是什么意思？",
+      "choices": [
+        "每天晚上",
+        "下周",
+        "短的"
+      ],
+      "answer": 1,
+      "whyHans": "「来週」在这里是“下周”。",
+      "whyHant": "「來週」在這里是“下周”。"
+    },
+    {
+      "hans": "哪句表示「即使忙也会联系」？",
+      "hant": "哪句表示「即使忙也會聯系」？",
+      "choices": [
+        "忙しくても連絡します",
+        "忙しかったら連絡しません",
+        "暇なときだけ連絡します"
+      ],
+      "answer": 0,
+      "whyHans": "「忙しくても」表示忙也不会改变会联系的打算。",
+      "whyHant": "「忙しくても」表示忙也不會改變會聯系的打算。"
+    },
+    {
+      "hans": "哪句的意思是「会。不过即使忙，我每天晚上也会联系。」？",
+      "hant": "哪句的意思是「會。不過即使忙，我每天晚上也會聯系。」？",
+      "choices": [
+        "短いメッセージで大丈夫ですよ。",
+        "ええ。でも、忙しくても毎晩連絡します。",
+        "来週は仕事が忙しくなりそうですか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

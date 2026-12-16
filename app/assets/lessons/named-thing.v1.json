@@ -1,0 +1,63 @@
+{
+  "id": "original-named-thing-96",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "『小さな庭』という本を借りました。",
+      "reading": "Chiisana Niwa to iu hon o karimashita.",
+      "hans": "我借了一本叫《小花园》的书。",
+      "hant": "我借了一本叫《小花園》的書。"
+    },
+    {
+      "ja": "どんな内容の本ですか。",
+      "reading": "Donna naiyō no hon desu ka.",
+      "hans": "是本讲什么的书？",
+      "hant": "是本講什么的書？"
+    },
+    {
+      "ja": "庭で野菜を育てる話です。",
+      "reading": "Niwa de yasai o sodateru hanashi desu.",
+      "hans": "是关于在院子里种菜的故事。",
+      "hant": "是關于在院子里種菜的故事。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「庭」在本课是什么意思？",
+      "hant": "「庭」在本課是什么意思？",
+      "choices": [
+        "内容",
+        "蔬菜",
+        "院子"
+      ],
+      "answer": 2,
+      "whyHans": "「庭」是“院子”。",
+      "whyHant": "「庭」是“院子”。"
+    },
+    {
+      "hans": "哪项表示「一家叫蓝窗的咖啡馆」？",
+      "hant": "哪項表示「一家叫藍窗的咖啡館」？",
+      "choices": [
+        "青い窓を見る喫茶店",
+        "青い窓という喫茶店",
+        "青い窓にあるパン"
+      ],
+      "answer": 1,
+      "whyHans": "「青い窓＋という＋喫茶店」把店名和类别连起来。",
+      "whyHant": "「青い窓＋という＋喫茶店」把店名和類別連起來。"
+    },
+    {
+      "hans": "哪句的意思是「是关于在院子里种菜的故事。」？",
+      "hant": "哪句的意思是「是關于在院子里種菜的故事。」？",
+      "choices": [
+        "どんな内容の本ですか。",
+        "庭で野菜を育てる話です。",
+        "『小さな庭』という本を借りました。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应最后一句会话。",
+      "whyHant": "這句話對應最后一句會話。"
+    }
+  ]
+}

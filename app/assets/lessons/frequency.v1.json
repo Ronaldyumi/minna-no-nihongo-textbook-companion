@@ -1,0 +1,63 @@
+{
+  "id": "original-frequency-11",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "週に何回泳ぎますか。",
+      "reading": "Shū ni nankai oyogimasu ka.",
+      "hans": "你一周游几次泳？",
+      "hant": "你一周游幾次泳？"
+    },
+    {
+      "ja": "週に二回泳ぎます。",
+      "reading": "Shū ni nikai oyogimasu.",
+      "hans": "我一周游两次泳。",
+      "hant": "我一周游兩次泳。"
+    },
+    {
+      "ja": "一回に一時間ぐらい泳ぎます。",
+      "reading": "Ikkai ni ichijikan gurai oyogimasu.",
+      "hans": "每次大约游一小时。",
+      "hant": "每次大約游一小時。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「一時間」表示什么？",
+      "hant": "「一時間」表示什么？",
+      "choices": [
+        "一点钟",
+        "一次",
+        "一小时"
+      ],
+      "answer": 2,
+      "whyHans": "「一時」是时刻，「一時間」是时长。",
+      "whyHant": "「一時」是時刻，「一時間」是時長。"
+    },
+    {
+      "hans": "「每周两次」填哪个？「週（　）二回泳ぎます。」",
+      "hant": "「每周兩次」填哪個？「週（　）二回泳ぎます。」",
+      "choices": [
+        "に",
+        "を",
+        "へ"
+      ],
+      "answer": 0,
+      "whyHans": "「週に＋次数」表示每周的频率。",
+      "whyHant": "「週に＋次數」表示每周的頻率。"
+    },
+    {
+      "hans": "每次大约游一小时，怎么说？",
+      "hant": "每次大約游一小時，怎么說？",
+      "choices": [
+        "毎日一時に泳ぎます。",
+        "一回に一時間ぐらい泳ぎます。",
+        "週に一回泳ぎます。"
+      ],
+      "answer": 1,
+      "whyHans": "「一回に」划定每一次，「ぐらい」表示大约。",
+      "whyHant": "「一回に」劃定每一次，「ぐらい」表示大約。"
+    }
+  ]
+}

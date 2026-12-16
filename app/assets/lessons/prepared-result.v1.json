@@ -1,0 +1,63 @@
+{
+  "id": "original-prepared-result-30",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "会議室の準備はできましたか。",
+      "reading": "Kaigishitsu no junbi wa dekimashita ka.",
+      "hans": "会议室准备好了吗？",
+      "hant": "會議室準備好了嗎？"
+    },
+    {
+      "ja": "はい、机の上に資料が置いてあります。",
+      "reading": "Hai, tsukue no ue ni shiryō ga oite arimasu.",
+      "hans": "是的，桌上已经摆好资料了。",
+      "hant": "是的，桌上已經擺好資料了。"
+    },
+    {
+      "ja": "入口には会議の時間が書いてあります。",
+      "reading": "Iriguchi ni wa kaigi no jikan ga kaite arimasu.",
+      "hans": "入口处已经写好了开会时间。",
+      "hant": "入口處已經寫好了開會時間。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「資料」是什么意思？",
+      "hant": "「資料」是什么意思？",
+      "choices": [
+        "入口",
+        "资料",
+        "准备"
+      ],
+      "answer": 1,
+      "whyHans": "「資料」在这里是“资料”。",
+      "whyHant": "「資料」在這里是“資料”。"
+    },
+    {
+      "hans": "哪项强调「资料已经摆好」？",
+      "hant": "哪項強調「資料已經擺好」？",
+      "choices": [
+        "資料が置いてあります",
+        "資料を置きます",
+        "人が資料を置いています"
+      ],
+      "answer": 0,
+      "whyHans": "「置いてあります」表示摆放完成，资料现在仍在那里。",
+      "whyHant": "「置いてあります」表示擺放完成，資料現在仍在那里。"
+    },
+    {
+      "hans": "哪句的意思是「是的，桌上已经摆好资料了。」？",
+      "hant": "哪句的意思是「是的，桌上已經擺好資料了。」？",
+      "choices": [
+        "入口には会議の時間が書いてあります。",
+        "はい、机の上に資料が置いてあります。",
+        "会議室の準備はできましたか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

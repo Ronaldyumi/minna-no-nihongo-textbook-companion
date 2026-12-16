@@ -1,0 +1,63 @@
+{
+  "id": "original-ask-permission-polite-50",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "会場の準備を手伝わせていただけませんか。",
+      "reading": "Kaijō no junbi o tetsudawasete itadakemasen ka.",
+      "hans": "能让我帮忙布置会场吗？",
+      "hant": "能讓我幫忙布置會場嗎？"
+    },
+    {
+      "ja": "ありがとうございます。こちらの椅子を並べてください。",
+      "reading": "Arigatō gozaimasu. Kochira no isu o narabete kudasai.",
+      "hans": "谢谢，请把这边的椅子排好。",
+      "hant": "謝謝，請把這邊的椅子排好。"
+    },
+    {
+      "ja": "はい、並べ終わったらお知らせします。",
+      "reading": "Hai, narabeowattara oshirase shimasu.",
+      "hans": "好的，排完后我会告诉您。",
+      "hant": "好的，排完后我會告訴您。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「会場」是什么意思？",
+      "hant": "「會場」是什么意思？",
+      "choices": [
+        "椅子",
+        "会场",
+        "排列"
+      ],
+      "answer": 1,
+      "whyHans": "「会場」在这里是“会场”。",
+      "whyHant": "「會場」在這里是“會場”。"
+    },
+    {
+      "hans": "你想亲自帮忙，哪句是在请求允许？",
+      "hant": "你想親自幫忙，哪句是在請求允許？",
+      "choices": [
+        "手伝っていただけませんか",
+        "手伝わせていただけませんか",
+        "手伝ってください"
+      ],
+      "answer": 1,
+      "whyHans": "「手伝わせて」在这里是在说让自己帮忙；没有使役形式的第一项是请别人帮忙。",
+      "whyHant": "「手伝わせて」在這里是在說讓自己幫忙；沒有使役形式的第一項是請別人幫忙。"
+    },
+    {
+      "hans": "哪句的意思是「能让我帮忙布置会场吗？」？",
+      "hant": "哪句的意思是「能讓我幫忙布置會場嗎？」？",
+      "choices": [
+        "はい、並べ終わったらお知らせします。",
+        "ありがとうございます。こちらの椅子を並べてください。",
+        "会場の準備を手伝わせていただけませんか。"
+      ],
+      "answer": 2,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

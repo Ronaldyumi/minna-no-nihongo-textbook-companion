@@ -1,0 +1,63 @@
+{
+  "id": "original-possibility-28",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "海で泳げますか。",
+      "reading": "Umi de oyogemasu ka.",
+      "hans": "你能在海里游泳吗？",
+      "hant": "你能在海里游泳嗎？"
+    },
+    {
+      "ja": "少し泳げますが、遠くまでは無理です。",
+      "reading": "Sukoshi oyogemasu ga, tōku made wa muri desu.",
+      "hans": "能游一点，但游不了太远。",
+      "hant": "能游一點，但游不了太遠。"
+    },
+    {
+      "ja": "妹は上手に泳げます。",
+      "reading": "Imōto wa jōzu ni oyogemasu.",
+      "hans": "我妹妹游得很好。",
+      "hant": "我妹妹游得很好。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「海」是什么意思？",
+      "hant": "「海」是什么意思？",
+      "choices": [
+        "海",
+        "一点",
+        "妹妹"
+      ],
+      "answer": 0,
+      "whyHans": "「海」在这里表示海。",
+      "whyHant": "「海」在這里表示海。"
+    },
+    {
+      "hans": "哪项表示「能读」？",
+      "hant": "哪項表示「能讀」？",
+      "choices": [
+        "読めます",
+        "読みました",
+        "読みません"
+      ],
+      "answer": 0,
+      "whyHans": "五段动词的词尾换成对应的え段再加る，例如「泳ぐ→泳げる」。一段动词如「食べる→食べられる」，「する→できる」。",
+      "whyHant": "五段動詞的詞尾換成對應的え段再加る，例如「泳ぐ→泳げる」。一段動詞如「食べる→食べられる」，「する→できる」。"
+    },
+    {
+      "hans": "哪句的意思是「能游一点，但游不了太远」？",
+      "hant": "哪句的意思是「能游一點，但游不了太遠」？",
+      "choices": [
+        "妹は上手に泳げます。",
+        "海で泳げますか。",
+        "少し泳げますが、遠くまでは無理です。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「少し泳げますが、遠くまでは無理です。」。",
+      "whyHant": "正確句是「少し泳げますが、遠くまでは無理です。」。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "original-the-more-63",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "最近読んでいる本はどうですか。",
+      "reading": "Saikin yonde iru hon wa dō desu ka.",
+      "hans": "你最近在读的那本书怎么样？",
+      "hant": "你最近在讀的那本書怎么樣？"
+    },
+    {
+      "ja": "読めば読むほど続きが気になります。",
+      "reading": "Yomeba yomu hodo tsuzuki ga ki ni narimasu.",
+      "hans": "越读越想知道接下来会怎样。",
+      "hant": "越讀越想知道接下來會怎樣。"
+    },
+    {
+      "ja": "読み終わったら、どんな話か教えてください。",
+      "reading": "Yomiowattara, donna hanashi ka oshiete kudasai.",
+      "hans": "读完后，跟我说说那是个什么故事吧。",
+      "hant": "讀完后，跟我說說那是個什么故事吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「最近」是什么意思？",
+      "hant": "「最近」是什么意思？",
+      "choices": [
+        "在意、想知道",
+        "后续内容",
+        "最近"
+      ],
+      "answer": 2,
+      "whyHans": "「最近」在这里是“最近”。",
+      "whyHant": "「最近」在這里是“最近”。"
+    },
+    {
+      "hans": "哪项能表达「越读越……」？",
+      "hant": "哪項能表達「越讀越……」？",
+      "choices": [
+        "読む前に",
+        "読めば読むほど",
+        "読んだばかり"
+      ],
+      "answer": 1,
+      "whyHans": "同一个动词先用ば形「読めば」，再用辞书形「読む」＋「ほど」。",
+      "whyHant": "同一個動詞先用ば形「読めば」，再用辭書形「読む」＋「ほど」。"
+    },
+    {
+      "hans": "哪句的意思是「越读越想知道接下来会怎样。」？",
+      "hant": "哪句的意思是「越讀越想知道接下來會怎樣。」？",
+      "choices": [
+        "読み終わったら、どんな話か教えてください。",
+        "読めば読むほど続きが気になります。",
+        "最近読んでいる本はどうですか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

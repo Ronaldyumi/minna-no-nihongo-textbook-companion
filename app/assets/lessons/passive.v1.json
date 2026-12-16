@@ -1,0 +1,63 @@
+{
+  "id": "original-passive-38",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "展示会では何かいいことがありましたか。",
+      "reading": "Tenjikai de wa nanika ii koto ga arimashita ka.",
+      "hans": "展览上有什么好事吗？",
+      "hant": "展覽上有什么好事嗎？"
+    },
+    {
+      "ja": "私は先生にほめられました。",
+      "reading": "Watashi wa sensei ni homeraremashita.",
+      "hans": "我受到了老师的表扬。",
+      "hant": "我受到了老師的表揚。"
+    },
+    {
+      "ja": "私の作品も、展示する作品に選ばれました。",
+      "reading": "Watashi no sakuhin mo, tenji suru sakuhin ni erabaremashita.",
+      "hans": "我的作品也入选了展品。",
+      "hant": "我的作品也入選了展品。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「展示会」是什么意思？",
+      "hant": "「展示會」是什么意思？",
+      "choices": [
+        "展览",
+        "作品",
+        "选择"
+      ],
+      "answer": 0,
+      "whyHans": "「展示会」表示展览。",
+      "whyHant": "「展示會」表示展覽。"
+    },
+    {
+      "hans": "哪个句子表示「我被老师表扬了」？",
+      "hant": "哪個句子表示「我被老師表揚了」？",
+      "choices": [
+        "先生は私にほめられました",
+        "私は先生にほめられました",
+        "私は先生をほめました"
+      ],
+      "answer": 1,
+      "whyHans": "「先生が私をほめました」从施动者说；「私は先生にほめられました」从受到表扬的人说。「に」标记施动者。五段如「選ぶ→選ばれる」，一段如「ほめる→ほめられる」。",
+      "whyHant": "「先生が私をほめました」從施動者說；「私は先生にほめられました」從受到表揚的人說。「に」標記施動者。五段如「選ぶ→選ばれる」，一段如「ほめる→ほめられる」。"
+    },
+    {
+      "hans": "哪句的意思是「我受到了老师的表扬」？",
+      "hant": "哪句的意思是「我受到了老師的表揚」？",
+      "choices": [
+        "私の作品も、展示する作品に選ばれました。",
+        "展示会では何かいいことがありましたか。",
+        "私は先生にほめられました。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「私は先生にほめられました。」。",
+      "whyHant": "正確句是「私は先生にほめられました。」。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "original-purpose-13",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "どこへ行きますか。",
+      "reading": "Doko e ikimasu ka.",
+      "hans": "你要去哪里？",
+      "hant": "你要去哪里？"
+    },
+    {
+      "ja": "店へパンを買いに行きます。",
+      "reading": "Mise e pan o kai ni ikimasu.",
+      "hans": "我去商店买面包。",
+      "hant": "我去商店買面包。"
+    },
+    {
+      "ja": "わたしもパンを買いに行きます。",
+      "reading": "Watashi mo pan o kai ni ikimasu.",
+      "hans": "我也去买面包。",
+      "hant": "我也去買面包。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「借りる」是做什么？",
+      "hant": "「借りる」是做什么？",
+      "choices": [
+        "买",
+        "借",
+        "读"
+      ],
+      "answer": 1,
+      "whyHans": "「借りる」是借入，不是买。",
+      "whyHant": "「借りる」是借入，不是買。"
+    },
+    {
+      "hans": "去买面包：「パンを（　）行きます。」",
+      "hant": "去買面包：「パンを（　）行きます。」",
+      "choices": [
+        "買って",
+        "買いますに",
+        "買いに"
+      ],
+      "answer": 2,
+      "whyHans": "「買います」去掉「ます」，得到「買いに行きます」。",
+      "whyHant": "「買います」去掉「ます」，得到「買いに行きます」。"
+    },
+    {
+      "hans": "「去图书馆借书」选哪句？",
+      "hant": "「去圖書館借書」選哪句？",
+      "choices": [
+        "図書館へ本を借りに行きます。",
+        "図書館で本を買いました。",
+        "店へ本を読みました。"
+      ],
+      "answer": 0,
+      "whyHans": "「図書館へ」给地点，「借りに」给目的。",
+      "whyHant": "「図書館へ」給地點，「借りに」給目的。"
+    }
+  ]
+}

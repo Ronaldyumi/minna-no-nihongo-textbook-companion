@@ -1,0 +1,63 @@
+{
+  "id": "original-plain-20",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "明日、映画を見る？",
+      "reading": "Ashita, eiga o miru?",
+      "hans": "明天看电影吗？",
+      "hant": "明天看電影嗎？"
+    },
+    {
+      "ja": "うん、駅の近くで見るよ。",
+      "reading": "Un, eki no chikaku de miru yo.",
+      "hans": "嗯，在车站附近看。",
+      "hant": "嗯，在車站附近看。"
+    },
+    {
+      "ja": "今日は映画を見ないよ。",
+      "reading": "Kyō wa eiga o minai yo.",
+      "hans": "今天不看电影。",
+      "hant": "今天不看電影。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「明日」是什么意思？",
+      "hant": "「明日」是什么意思？",
+      "choices": [
+        "明天",
+        "电影",
+        "附近"
+      ],
+      "answer": 0,
+      "whyHans": "「明日」在这里表示明天。",
+      "whyHant": "「明日」在這里表示明天。"
+    },
+    {
+      "hans": "「去」的普通体肯定形式是？",
+      "hant": "「去」的普通體肯定形式是？",
+      "choices": [
+        "行く",
+        "行きます",
+        "行きません"
+      ],
+      "answer": 0,
+      "whyHans": "动词礼貌体「行きます・行きません」在普通体里可说「行く・行かない」。",
+      "whyHant": "動詞禮貌體「行きます・行きません」在普通體里可說「行く・行かない」。"
+    },
+    {
+      "hans": "哪句的意思是「嗯，在车站附近看」？",
+      "hant": "哪句的意思是「嗯，在車站附近看」？",
+      "choices": [
+        "今日は映画を見ないよ。",
+        "明日、映画を見る？",
+        "うん、駅の近くで見るよ。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「うん、駅の近くで見るよ。」。",
+      "whyHant": "正確句是「うん、駅の近くで見るよ。」。"
+    }
+  ]
+}

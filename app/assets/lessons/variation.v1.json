@@ -1,0 +1,63 @@
+{
+  "id": "original-variation-67",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "ごみを出す日はどこでも同じですか。",
+      "reading": "Gomi o dasu hi wa doko demo onaji desu ka.",
+      "hans": "各地倒垃圾的日子都一样吗？",
+      "hant": "各地倒垃圾的日子都一樣嗎？"
+    },
+    {
+      "ja": "いいえ、町によってごみを出す日が違います。",
+      "reading": "Iie, machi ni yotte gomi o dasu hi ga chigaimasu.",
+      "hans": "不，倒垃圾的日子因城镇而异。",
+      "hant": "不，倒垃圾的日子因城鎮而異。"
+    },
+    {
+      "ja": "引っ越したら、まず町の案内を確認しましょう。",
+      "reading": "Hikkoshitara, mazu machi no annai o kakunin shimashō.",
+      "hans": "搬家后，先查一下当地的指引吧。",
+      "hant": "搬家后，先查一下當地的指引吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「町」是什么意思？",
+      "hant": "「町」是什么意思？",
+      "choices": [
+        "指引",
+        "搬家",
+        "城镇"
+      ],
+      "answer": 2,
+      "whyHans": "「町」表示城镇。",
+      "whyHant": "「町」表示城鎮。"
+    },
+    {
+      "hans": "哪句表达「营业时间因店而异」？",
+      "hant": "哪句表達「營業時間因店而異」？",
+      "choices": [
+        "店によって営業時間が違います",
+        "店はいつも同じ時間に開きます",
+        "うちの店は毎日開きます"
+      ],
+      "answer": 0,
+      "whyHans": "「名词＋によって違う」说明情况随着某个因素而不同。比如「町によって違います」就是说因城镇而异。",
+      "whyHant": "「名詞＋によって違う」說明情況隨著某個因素而不同。比如「町によって違います」就是說因城鎮而異。"
+    },
+    {
+      "hans": "哪句的意思是「不，倒垃圾的日子因城镇而异」？",
+      "hant": "哪句的意思是「不，倒垃圾的日子因城鎮而異」？",
+      "choices": [
+        "ごみを出す日はどこでも同じですか。",
+        "いいえ、町によってごみを出す日が違います。",
+        "引っ越したら、まず町の案内を確認しましょう。"
+      ],
+      "answer": 1,
+      "whyHans": "正确句是「いいえ、町によってごみを出す日が違います。」。",
+      "whyHant": "正確句是「いいえ、町によってごみを出す日が違います。」。"
+    }
+  ]
+}

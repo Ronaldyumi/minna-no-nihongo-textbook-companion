@@ -1,0 +1,63 @@
+{
+  "id": "original-benefit-26",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "だれが宿題を見てくれましたか。",
+      "reading": "Dare ga shukudai o mite kuremashita ka.",
+      "hans": "谁帮你看了作业？",
+      "hant": "誰幫你看了作業？"
+    },
+    {
+      "ja": "兄が見てくれました。",
+      "reading": "Ani ga mite kuremashita.",
+      "hans": "是哥哥帮我看的。",
+      "hant": "是哥哥幫我看的。"
+    },
+    {
+      "ja": "私は弟に漢字を教えてあげました。",
+      "reading": "Watashi wa otōto ni kanji o oshiete agemashita.",
+      "hans": "我教了弟弟汉字。",
+      "hant": "我教了弟弟漢字。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「宿題」是什么意思？",
+      "hant": "「宿題」是什么意思？",
+      "choices": [
+        "作业",
+        "哥哥",
+        "弟弟"
+      ],
+      "answer": 0,
+      "whyHans": "「宿題」在这里表示作业。",
+      "whyHant": "「宿題」在這里表示作業。"
+    },
+    {
+      "hans": "「友達が私にノートを見せて（　）」表示朋友帮我，选哪项？",
+      "hant": "「友達が私にノートを見せて（　）」表示朋友幫我，選哪項？",
+      "choices": [
+        "くれました",
+        "あげました",
+        "みました"
+      ],
+      "answer": 0,
+      "whyHans": "「友達が私に～てくれる」是朋友帮我；「私が友達に～てあげる」是我帮朋友。",
+      "whyHant": "「友達が私に～てくれる」是朋友幫我；「私が友達に～てあげる」是我幫朋友。"
+    },
+    {
+      "hans": "哪句的意思是「是哥哥帮我看的」？",
+      "hant": "哪句的意思是「是哥哥幫我看的」？",
+      "choices": [
+        "私は弟に漢字を教えてあげました。",
+        "だれが宿題を見てくれましたか。",
+        "兄が見てくれました。"
+      ],
+      "answer": 2,
+      "whyHans": "正确句是「兄が見てくれました。」。",
+      "whyHant": "正確句是「兄が見てくれました。」。"
+    }
+  ]
+}

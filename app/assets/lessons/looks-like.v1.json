@@ -1,0 +1,63 @@
+{
+  "id": "original-looks-like-33",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "どのパンにしますか。",
+      "reading": "Dono pan ni shimasu ka.",
+      "hans": "你选哪个面包？",
+      "hant": "你選哪個面包？"
+    },
+    {
+      "ja": "その丸いパンは甘そうですね。",
+      "reading": "Sono marui pan wa amasō desu ne.",
+      "hans": "那个圆面包看起来挺甜。",
+      "hant": "那個圓面包看起來挺甜。"
+    },
+    {
+      "ja": "私は辛そうなパンにします。",
+      "reading": "Watashi wa karasō na pan ni shimasu.",
+      "hans": "我选看起来辣的面包。",
+      "hant": "我選看起來辣的面包。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「丸い」是什么意思？",
+      "hant": "「丸い」是什么意思？",
+      "choices": [
+        "辣的",
+        "甜的",
+        "圆的"
+      ],
+      "answer": 2,
+      "whyHans": "「丸い」在这里是“圆的”。",
+      "whyHant": "「丸い」在這里是“圓的”。"
+    },
+    {
+      "hans": "还没吃，你想说「看起来很甜」，哪项合适？",
+      "hant": "還沒吃，你想說「看起來很甜」，哪項合適？",
+      "choices": [
+        "甘そうです",
+        "甘いです",
+        "甘かったです"
+      ],
+      "answer": 0,
+      "whyHans": "「甘い」去掉最后一个「い」，加「そう」，得到「甘そう」。",
+      "whyHant": "「甘い」去掉最后一個「い」，加「そう」，得到「甘そう」。"
+    },
+    {
+      "hans": "哪句的意思是「我选看起来辣的面包。」？",
+      "hant": "哪句的意思是「我選看起來辣的面包。」？",
+      "choices": [
+        "私は辛そうなパンにします。",
+        "その丸いパンは甘そうですね。",
+        "どのパンにしますか。"
+      ],
+      "answer": 0,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

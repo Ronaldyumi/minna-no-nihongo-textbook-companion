@@ -1,0 +1,16 @@
+artifacts/
+*.zip
+*.exe
+*.dll
+*.apk
+*.aab
+*.ipa
+*.msix
+*.jks
+*.keystore
+*.pfx
+*.pem
+.env*
+
+!/materials/audio/audio-*.zip
+/app/web/mnn_audio/*.mp3

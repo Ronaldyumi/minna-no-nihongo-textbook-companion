@@ -1,0 +1,63 @@
+{
+  "id": "original-unintended-result-52",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "あっ、電車に傘を忘れてしまいました。",
+      "reading": "A, densha ni kasa o wasurete shimaimashita.",
+      "hans": "啊，我把伞忘在电车上了。",
+      "hant": "啊，我把傘忘在電車上了。"
+    },
+    {
+      "ja": "どんな傘でしたか。",
+      "reading": "Donna kasa deshita ka.",
+      "hans": "是什么样的伞？",
+      "hant": "是什么樣的傘？"
+    },
+    {
+      "ja": "黒くて、持ち手が丸い傘です。",
+      "reading": "Kurokute, mochite ga marui kasa desu.",
+      "hans": "是一把黑色的、伞柄圆圆的伞。",
+      "hant": "是一把黑色的、傘柄圓圓的傘。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「電車」是什么意思？",
+      "hant": "「電車」是什么意思？",
+      "choices": [
+        "把手",
+        "电车",
+        "忘记"
+      ],
+      "answer": 1,
+      "whyHans": "「電車」在这里是“电车”。",
+      "whyHant": "「電車」在這里是“電車”。"
+    },
+    {
+      "hans": "哪句最直接表达「糟了，把伞忘了」？",
+      "hant": "哪句最直接表達「糟了，把傘忘了」？",
+      "choices": [
+        "傘を忘れないようにします",
+        "傘を忘れてしまいました",
+        "傘を持っていきます"
+      ],
+      "answer": 1,
+      "whyHans": "「忘れてしまいました」是已经忘了，并带着遗憾。",
+      "whyHant": "「忘れてしまいました」是已經忘了，并帶著遺憾。"
+    },
+    {
+      "hans": "哪句的意思是「啊，我把伞忘在电车上了。」？",
+      "hant": "哪句的意思是「啊，我把傘忘在電車上了。」？",
+      "choices": [
+        "黒くて、持ち手が丸い傘です。",
+        "どんな傘でしたか。",
+        "あっ、電車に傘を忘れてしまいました。"
+      ],
+      "answer": 2,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

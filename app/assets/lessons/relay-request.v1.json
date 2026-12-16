@@ -1,0 +1,63 @@
+{
+  "id": "original-relay-request-60",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "会議の時間をもう確認しましたか。",
+      "reading": "Kaigi no jikan o mō kakunin shimashita ka.",
+      "hans": "已经确认过开会时间了吗？",
+      "hant": "已經確認過開會時間了嗎？"
+    },
+    {
+      "ja": "まだです。佐藤さんに確認するように頼みました。",
+      "reading": "Mada desu. Satō-san ni kakunin suru yō ni tanomimashita.",
+      "hans": "还没有，我请佐藤确认一下了。",
+      "hant": "還沒有，我請佐藤確認一下了。"
+    },
+    {
+      "ja": "分かったら、私にも連絡してください。",
+      "reading": "Wakattara, watashi ni mo renraku shite kudasai.",
+      "hans": "知道了也请联系我。",
+      "hant": "知道了也請聯系我。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「確認」是什么意思？",
+      "hant": "「確認」是什么意思？",
+      "choices": [
+        "联系",
+        "确认",
+        "拜托"
+      ],
+      "answer": 1,
+      "whyHans": "「確認」在这里是“确认”。",
+      "whyHant": "「確認」在這里是“確認”。"
+    },
+    {
+      "hans": "哪句表示「请佐藤确认一下了」？",
+      "hant": "哪句表示「請佐藤確認一下了」？",
+      "choices": [
+        "佐藤さんが確認しました",
+        "佐藤さんに確認するように頼みました",
+        "佐藤さんに会うことにしました"
+      ],
+      "answer": 1,
+      "whyHans": "「佐藤さんに」指受托的人，「確認するように」指请托内容。",
+      "whyHant": "「佐藤さんに」指受托的人，「確認するように」指請托內容。"
+    },
+    {
+      "hans": "哪句的意思是「还没有，我请佐藤确认一下了。」？",
+      "hant": "哪句的意思是「還沒有，我請佐藤確認一下了。」？",
+      "choices": [
+        "分かったら、私にも連絡してください。",
+        "まだです。佐藤さんに確認するように頼みました。",
+        "会議の時間をもう確認しましたか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

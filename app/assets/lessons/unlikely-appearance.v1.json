@@ -1,0 +1,63 @@
+{
+  "id": "original-unlikely-appearance-51",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "まだ雨の音が大きいですね。",
+      "reading": "Mada ame no oto ga ōkii desu ne.",
+      "hans": "雨声还是很大呢。",
+      "hant": "雨聲還是很大呢。"
+    },
+    {
+      "ja": "この雨はすぐにはやみそうにありません。",
+      "reading": "Kono ame wa sugu ni wa yamisō ni arimasen.",
+      "hans": "这雨看样子一时半会儿停不了。",
+      "hant": "這雨看樣子一時半會兒停不了。"
+    },
+    {
+      "ja": "それなら、少し中で待ちましょう。",
+      "reading": "Sore nara, sukoshi naka de machimashō.",
+      "hans": "那我们在里面等一会儿吧。",
+      "hant": "那我們在里面等一會兒吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「音」是什么意思？",
+      "hant": "「音」是什么意思？",
+      "choices": [
+        "里面",
+        "雨",
+        "声音"
+      ],
+      "answer": 2,
+      "whyHans": "「音」在这里是“声音”。",
+      "whyHant": "「音」在這里是“聲音”。"
+    },
+    {
+      "hans": "哪句表示「看样子不会很快停」？",
+      "hant": "哪句表示「看樣子不會很快停」？",
+      "choices": [
+        "すぐにやみそうです",
+        "すぐにはやみそうにありません",
+        "もうやみました"
+      ],
+      "answer": 1,
+      "whyHans": "「やみそうにありません」是否定预判。",
+      "whyHant": "「やみそうにありません」是否定預判。"
+    },
+    {
+      "hans": "哪句的意思是「这雨看样子一时半会儿停不了。」？",
+      "hant": "哪句的意思是「這雨看樣子一時半會兒停不了。」？",
+      "choices": [
+        "それなら、少し中で待ちましょう。",
+        "この雨はすぐにはやみそうにありません。",
+        "まだ雨の音が大きいですね。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

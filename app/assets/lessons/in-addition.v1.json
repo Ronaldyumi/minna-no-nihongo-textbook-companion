@@ -1,0 +1,63 @@
+{
+  "id": "original-in-addition-90",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "来週から朝食のメニューが変わるんですか。",
+      "reading": "Raishū kara chōshoku no menyū ga kawaru n desu ka.",
+      "hans": "下周开始早餐菜单要变吗？",
+      "hant": "下周開始早餐菜單要變嗎？"
+    },
+    {
+      "ja": "はい、今までのパンに加えて、おかゆも出します。",
+      "reading": "Hai, ima made no pan ni kuwaete, okayu mo dashimasu.",
+      "hans": "是的，除了原有的面包，还会供应粥。",
+      "hant": "是的，除了原有的面包，還會供應粥。"
+    },
+    {
+      "ja": "温かいものが選べると、うれしいです。",
+      "reading": "Atatakai mono ga eraberu to, ureshii desu.",
+      "hans": "能选热乎的早餐，我很高兴。",
+      "hant": "能選熱乎的早餐，我很高興。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「朝食」是什么意思？",
+      "hant": "「朝食」是什么意思？",
+      "choices": [
+        "添加",
+        "早餐",
+        "能选择"
+      ],
+      "answer": 1,
+      "whyHans": "这里指早餐。",
+      "whyHant": "這里指早餐。"
+    },
+    {
+      "hans": "哪一句表示「除了地图，也会发时刻表」？",
+      "hant": "哪一句表示「除了地圖，也會發時刻表」？",
+      "choices": [
+        "地図の代わりに時刻表を配ります",
+        "地図に加えて時刻表も配ります",
+        "地図だけを配ります"
+      ],
+      "answer": 1,
+      "whyHans": "「地図に加えて」表示地图已有，时刻表是另外加发的。",
+      "whyHant": "「地図に加えて」表示地圖已有，時刻表是另外加發的。"
+    },
+    {
+      "hans": "哪句的意思是「是的，除了原有的面包，还会供应粥。」？",
+      "hant": "哪句的意思是「是的，除了原有的面包，還會供應粥。」？",
+      "choices": [
+        "温かいものが選べると、うれしいです。",
+        "はい、今までのパンに加えて、おかゆも出します。",
+        "来週から朝食のメニューが変わるんですか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句对应题干的意思。",
+      "whyHant": "這句對應題干的意思。"
+    }
+  ]
+}

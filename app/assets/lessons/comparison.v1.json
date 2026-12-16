@@ -1,0 +1,63 @@
+{
+  "id": "original-comparison-12",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "バスと電車と、どちらが速いですか。",
+      "reading": "Basu to densha to, dochira ga hayai desu ka.",
+      "hans": "公交车和电车哪种更快？",
+      "hant": "公交車和電車哪種更快？"
+    },
+    {
+      "ja": "バスより電車のほうが速いです。",
+      "reading": "Basu yori densha no hō ga hayai desu.",
+      "hans": "电车比公交车快。",
+      "hant": "電車比公交車快。"
+    },
+    {
+      "ja": "じゃ、電車で行きましょう。",
+      "reading": "Ja, densha de ikimashō.",
+      "hans": "那我们坐电车去吧。",
+      "hant": "那我們坐電車去吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「速い」在这课表示什么？",
+      "hant": "「速い」在這課表示什么？",
+      "choices": [
+        "速度快",
+        "价钱便宜",
+        "开始得早"
+      ],
+      "answer": 0,
+      "whyHans": "「速い」这里说速度；「安い」说价格低。",
+      "whyHant": "「速い」這里說速度；「安い」說價格低。"
+    },
+    {
+      "hans": "电车比公交车快，哪句对？",
+      "hant": "電車比公交車快，哪句對？",
+      "choices": [
+        "電車よりバスのほうが速いです。",
+        "バスより電車のほうが速いです。",
+        "バスと電車は同じです。"
+      ],
+      "answer": 1,
+      "whyHans": "「より」前面放基准，「のほうが」前面放更快的选项。",
+      "whyHant": "「より」前面放基準，「のほうが」前面放更快的選項。"
+    },
+    {
+      "hans": "想问哪种更便宜，怎么说？",
+      "hant": "想問哪種更便宜，怎么說？",
+      "choices": [
+        "どこで買いますか。",
+        "何時に行きますか。",
+        "バスと電車と、どちらが安いですか。"
+      ],
+      "answer": 2,
+      "whyHans": "「どちら」在两个选择中询问一个。",
+      "whyHant": "「どちら」在兩個選擇中詢問一個。"
+    }
+  ]
+}

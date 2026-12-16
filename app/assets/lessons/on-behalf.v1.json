@@ -1,0 +1,63 @@
+{
+  "id": "original-on-behalf-91",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "開会のあいさつは、どなたがなさいますか。",
+      "reading": "Kaikai no aisatsu wa, donata ga nasaimasu ka.",
+      "hans": "谁来致开幕词？",
+      "hant": "誰來致開幕詞？"
+    },
+    {
+      "ja": "担当者が遅れるので、私が担当者に代わってあいさつします。",
+      "reading": "Tantōsha ga okureru node, watashi ga tantōsha ni kawatte aisatsu shimasu.",
+      "hans": "负责人会迟到，我替他致辞。",
+      "hant": "負責人會遲到，我替他致辭。"
+    },
+    {
+      "ja": "では、マイクをこちらに用意します。",
+      "reading": "Dewa, maiku o kochira ni yōi shimasu.",
+      "hans": "那我把麦克风准备在这里。",
+      "hant": "那我把麥克風準備在這里。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「担当者」是什么意思？",
+      "hant": "「擔當者」是什么意思？",
+      "choices": [
+        "开幕",
+        "负责人",
+        "准备"
+      ],
+      "answer": 1,
+      "whyHans": "这里指负责人。",
+      "whyHant": "這里指負責人。"
+    },
+    {
+      "hans": "哪项表示「替店长向来宾致谢」？",
+      "hant": "哪項表示「替店長向來賓致謝」？",
+      "choices": [
+        "店長について説明します",
+        "店長と一緒にお礼を言います",
+        "店長に代わってお礼を言います"
+      ],
+      "answer": 2,
+      "whyHans": "用「店長に代わって」表示承担店长原本的职责。",
+      "whyHant": "用「店長に代わって」表示承擔店長原本的職責。"
+    },
+    {
+      "hans": "哪句的意思是「负责人会迟到，我替他致辞。」？",
+      "hant": "哪句的意思是「負責人會遲到，我替他致辭。」？",
+      "choices": [
+        "では、マイクをこちらに用意します。",
+        "担当者が遅れるので、私が担当者に代わってあいさつします。",
+        "開会のあいさつは、どなたがなさいますか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句对应题干的意思。",
+      "whyHant": "這句對應題干的意思。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "original-topic-70",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "きょうは何について話すんですか。",
+      "reading": "Kyō wa nani ni tsuite hanasu n desu ka.",
+      "hans": "今天要谈什么主题？",
+      "hant": "今天要談什么主題？"
+    },
+    {
+      "ja": "町の防災について話します。",
+      "reading": "Machi no bōsai ni tsuite hanashimasu.",
+      "hans": "要谈社区防灾。",
+      "hant": "要談社區防災。"
+    },
+    {
+      "ja": "避難場所についても質問していいですか。",
+      "reading": "Hinan basho ni tsuite mo shitsumon shite ii desu ka.",
+      "hans": "也可以问避难地点的事吗？",
+      "hant": "也可以問避難地點的事嗎？"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「防災」是什么意思？",
+      "hant": "「防災」是什么意思？",
+      "choices": [
+        "避难地点",
+        "防灾",
+        "提问"
+      ],
+      "answer": 1,
+      "whyHans": "这里指防灾。",
+      "whyHant": "這里指防災。"
+    },
+    {
+      "hans": "哪项表示「关于这个镇的历史」？",
+      "hant": "哪項表示「關于這個鎮的歷史」？",
+      "choices": [
+        "町の歴史について",
+        "町の歴史に比べて",
+        "町の歴史のおかげで"
+      ],
+      "answer": 0,
+      "whyHans": "用「について」标明主题。",
+      "whyHant": "用「について」標明主題。"
+    },
+    {
+      "hans": "哪句的意思是「要谈社区防灾。」？",
+      "hant": "哪句的意思是「要談社區防災。」？",
+      "choices": [
+        "避難場所についても質問していいですか。",
+        "町の防災について話します。",
+        "きょうは何について話すんですか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句对应题干的意思。",
+      "whyHant": "這句對應題干的意思。"
+    }
+  ]
+}

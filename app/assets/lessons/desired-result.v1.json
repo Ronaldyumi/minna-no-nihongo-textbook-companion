@@ -1,0 +1,63 @@
+{
+  "id": "original-desired-result-72",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "このポスター、もっと見やすくできますか。",
+      "reading": "Kono posutā, motto miyasuku dekimasu ka.",
+      "hans": "这张海报能做得更容易看清吗？",
+      "hant": "這張海報能做得更容易看清嗎？"
+    },
+    {
+      "ja": "遠くからでも読めるように、字を大きくします。",
+      "reading": "Tōku kara demo yomeru yō ni, ji o ōkiku shimasu.",
+      "hans": "为了从远处也能看清，我会把字放大。",
+      "hant": "為了從遠處也能看清，我會把字放大。"
+    },
+    {
+      "ja": "では、背景は白にしましょう。",
+      "reading": "Dewa, haikei wa shiro ni shimashō.",
+      "hans": "那背景就用白色吧。",
+      "hant": "那背景就用白色吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「背景」是什么意思？",
+      "hant": "「背景」是什么意思？",
+      "choices": [
+        "远处",
+        "背景",
+        "文字"
+      ],
+      "answer": 1,
+      "whyHans": "这里指背景。",
+      "whyHant": "這里指背景。"
+    },
+    {
+      "hans": "哪项表示「为了不忘带钥匙」？",
+      "hant": "哪項表示「為了不忘帶鑰匙」？",
+      "choices": [
+        "鍵を忘れないそうです",
+        "鍵を忘れないことがあります",
+        "鍵を忘れないように"
+      ],
+      "answer": 2,
+      "whyHans": "「ように」说明行动希望避免的结果。",
+      "whyHant": "「ように」說明行動希望避免的結果。"
+    },
+    {
+      "hans": "哪句的意思是「为了从远处也能看清，我会把字放大。」？",
+      "hant": "哪句的意思是「為了從遠處也能看清，我會把字放大。」？",
+      "choices": [
+        "では、背景は白にしましょう。",
+        "遠くからでも読めるように、字を大きくします。",
+        "このポスター、もっと見やすくできますか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句对应题干的意思。",
+      "whyHant": "這句對應題干的意思。"
+    }
+  ]
+}

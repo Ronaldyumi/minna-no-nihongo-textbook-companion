@@ -1,0 +1,63 @@
+{
+  "id": "original-even-66",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "昨日はどうして電話に出られなかったんですか。",
+      "reading": "Kinō wa dōshite denwa ni derarenakattan desu ka.",
+      "hans": "昨天为什么没能接电话？",
+      "hant": "昨天為什么沒能接電話？"
+    },
+    {
+      "ja": "仕事が忙しくて、昼ご飯さえ食べられませんでした。",
+      "reading": "Shigoto ga isogashikute, hirugohan sae taberaremasen deshita.",
+      "hans": "工作太忙，连午饭都没能吃。",
+      "hant": "工作太忙，連午飯都沒能吃。"
+    },
+    {
+      "ja": "今日は少し早く帰って休みます。",
+      "reading": "Kyō wa sukoshi hayaku kaette yasumimasu.",
+      "hans": "今天我早点回去休息。",
+      "hant": "今天我早點回去休息。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「昼ご飯」是什么意思？",
+      "hant": "「晝ご飯」是什么意思？",
+      "choices": [
+        "休息",
+        "午饭",
+        "电话"
+      ],
+      "answer": 1,
+      "whyHans": "「昼ご飯」表示午饭。",
+      "whyHant": "「晝ご飯」表示午飯。"
+    },
+    {
+      "hans": "哪句表示「连水都没能喝」？",
+      "hant": "哪句表示「連水都沒能喝」？",
+      "choices": [
+        "水だけ飲みました",
+        "水を二杯飲みました",
+        "水さえ飲めませんでした"
+      ],
+      "answer": 2,
+      "whyHans": "「さえ」突出连某件事都如此。例如「昼ご飯さえ食べられませんでした」强调连午饭都没能吃。不是单纯列举。",
+      "whyHant": "「さえ」突出連某件事都如此。例如「晝ご飯さえ食べられませんでした」強調連午飯都沒能吃。不是單純列舉。"
+    },
+    {
+      "hans": "哪句的意思是「工作太忙，连午饭都没能吃」？",
+      "hant": "哪句的意思是「工作太忙，連午飯都沒能吃」？",
+      "choices": [
+        "仕事が忙しくて、昼ご飯さえ食べられませんでした。",
+        "今日は少し早く帰って休みます。",
+        "昨日はどうして電話に出られなかったんですか。"
+      ],
+      "answer": 0,
+      "whyHans": "正确句是「仕事が忙しくて、昼ご飯さえ食べられませんでした。」。",
+      "whyHant": "正確句是「仕事が忙しくて、晝ご飯さえ食べられませんでした。」。"
+    }
+  ]
+}

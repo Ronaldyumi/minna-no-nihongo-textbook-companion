@@ -1,0 +1,63 @@
+{
+  "id": "original-begin-action-83",
+  "version": 1,
+  "provenance": "Original project-authored content; no textbook adaptation.",
+  "examples": [
+    {
+      "ja": "展示会はもう開きましたか。",
+      "reading": "Tenjikai wa mō hirakimashita ka.",
+      "hans": "展览已经开场了吗？",
+      "hant": "展覽已經開場了嗎？"
+    },
+    {
+      "ja": "まだですが、入口に人が集まり始めました。",
+      "reading": "Mada desu ga, iriguchi ni hito ga atsumarihajimemashita.",
+      "hans": "还没有，不过入口已经开始聚集人了。",
+      "hant": "還沒有，不過入口已經開始聚集人了。"
+    },
+    {
+      "ja": "では、私たちも列の後ろに並びましょう。",
+      "reading": "Dewa, watashitachi mo retsu no ushiro ni narabimashō.",
+      "hans": "那我们也去排在队尾吧。",
+      "hant": "那我們也去排在隊尾吧。"
+    }
+  ],
+  "questions": [
+    {
+      "hans": "「展示会」是什么意思？",
+      "hant": "「展示會」是什么意思？",
+      "choices": [
+        "队伍",
+        "聚集",
+        "展览"
+      ],
+      "answer": 2,
+      "whyHans": "「展示会」在这里是“展览”。",
+      "whyHant": "「展示會」在這里是“展覽”。"
+    },
+    {
+      "hans": "哪句表示「开始聚集」？",
+      "hant": "哪句表示「開始聚集」？",
+      "choices": [
+        "人が集まりきりました",
+        "人が集まり始めました",
+        "人が帰り始めました"
+      ],
+      "answer": 1,
+      "whyHans": "「集まり＋始める」就是开始聚集。",
+      "whyHant": "「集まり＋始める」就是開始聚集。"
+    },
+    {
+      "hans": "哪句的意思是「还没有，不过入口已经开始聚集人了。」？",
+      "hant": "哪句的意思是「還沒有，不過入口已經開始聚集人了。」？",
+      "choices": [
+        "では、私たちも列の後ろに並びましょう。",
+        "まだですが、入口に人が集まり始めました。",
+        "展示会はもう開きましたか。"
+      ],
+      "answer": 1,
+      "whyHans": "这句话对应例句的意思。",
+      "whyHant": "這句話對應例句的意思。"
+    }
+  ]
+}

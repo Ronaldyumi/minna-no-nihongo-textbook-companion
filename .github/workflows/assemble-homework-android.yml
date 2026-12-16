@@ -1,0 +1,36 @@
+name: Assemble the verified Android homework APK
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: homework-android-v0-1-0
+  cancel-in-progress: false
+jobs:
+  combine:
+    if: github.repository == 'Ronaldyumi/minna-no-nihongo-textbook-companion' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Verify parts and publish the identical signed APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          repo='Ronaldyumi/minna-no-nihongo-textbook-companion'
+          tag='v0.1.0-homework'
+          apk='Minna-Textbook-Companion-v0.1.0-Android-Evaluation.apk'
+          sha='ad0684ad3da18a88d52c3b1512e32979f4ebb83167d98e318ce04ed45ab698b6'
+          test "$(gh api "repos/$repo/releases/tags/$tag" --jq '.id')" = 484547364
+          mkdir -p "$RUNNER_TEMP/android-homework"
+          cd "$RUNNER_TEMP/android-homework"
+          gh release download "$tag" --repo "$repo" --pattern "$apk.part*"
+          cat "$apk.part01" "$apk.part02" "$apk.part03" "$apk.part04" > "$apk"
+          printf '%s  %s\n' "$sha" "$apk" | sha256sum --check
+          if gh release view "$tag" --repo "$repo" --json assets --jq ".assets[] | select(.name == \"$apk\") | .name" | grep -Fxq "$apk"; then
+            test "$(gh api "repos/$repo/releases/tags/$tag" --jq ".assets[] | select(.name == \"$apk\" and .state == \"uploaded\") | .digest")" = "sha256:$sha"
+          else
+            gh release upload "$tag" "$apk#Android APK - direct download" --repo "$repo"
+          fi
+          test "$(gh api "repos/$repo/releases/tags/$tag" --jq ".assets[] | select(.name == \"$apk\" and .state == \"uploaded\") | .digest")" = "sha256:$sha"

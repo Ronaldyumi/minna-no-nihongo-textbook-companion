@@ -414,10 +414,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get voiceTitle => '日语音色';
 
   @override
-  String get voiceMei => '女声 Mei';
+  String get voiceMei => '女声 1（VOICEVOX Nemo）';
 
   @override
-  String get voiceNitech => '男声 NIT';
+  String get voiceNitech => '男声 1（VOICEVOX Nemo）';
 
   @override
   String get voiceSaveFailed => '无法保存音色，仍使用原来的声音。';
@@ -1037,6 +1037,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get lesson100Aim => '能在实际场景中回顾进步并确定下一步。';
+
+  @override
+  String get kanaReadAll => '朗读全部';
+
+  @override
+  String get kanaStopAll => '停止朗读';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -1302,10 +1308,10 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   String get voiceTitle => '日语音色';
 
   @override
-  String get voiceMei => '女声 Mei';
+  String get voiceMei => '女声 1（VOICEVOX Nemo）';
 
   @override
-  String get voiceNitech => '男声 NIT';
+  String get voiceNitech => '男声 1（VOICEVOX Nemo）';
 
   @override
   String get voiceSaveFailed => '无法保存音色，仍使用原来的声音。';
@@ -1925,6 +1931,12 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get lesson100Aim => '能在实际场景中回顾进步并确定下一步。';
+
+  @override
+  String get kanaReadAll => '朗读全部';
+
+  @override
+  String get kanaStopAll => '停止朗读';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -2336,10 +2348,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get voiceTitle => '日語音色';
 
   @override
-  String get voiceMei => '女聲 Mei';
+  String get voiceMei => '女聲 1（VOICEVOX Nemo）';
 
   @override
-  String get voiceNitech => '男聲 NIT';
+  String get voiceNitech => '男聲 1（VOICEVOX Nemo）';
 
   @override
   String get voiceSaveFailed => '無法儲存音色，仍使用原本的聲音。';
@@ -2959,4 +2971,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get lesson100Aim => '能在實際場景中回顧進步并確定下一步。';
+
+  @override
+  String get kanaReadAll => '朗讀全部';
+
+  @override
+  String get kanaStopAll => '停止朗讀';
 }

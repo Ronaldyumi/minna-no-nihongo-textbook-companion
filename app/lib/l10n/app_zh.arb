@@ -1,5 +1,11 @@
 {
-  "@homeLessonCount": {"placeholders": {"count": {"type": "int"}}},
+  "@homeLessonCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "homeBackupDetail": "导出或恢复本机学习进度。",
   "homeReviewDetail": "重做已到复习时间的错题；不是每五课或每二十五课的复习。",
   "homeToolsHeading": "复习与进度",
@@ -30,8 +36,25 @@
   "language": "界面语言",
   "notFound": "找不到此页面",
   "returnHome": "返回首页",
-"catalogLoading":"正在读取课程…","catalogEmpty":"还没有导入课程。","catalogStorageUnavailable":"本地存储不可用，无法读取课程。","catalogReadError":"无法读取本地课程。","catalogRetry":"重试","catalogCompleted":"已完成","catalogNotCompleted":"未完成",
-"introTitle":"第 1 课：自我介绍","introCourse":"原创日语入门","introLevel":"初学者","introAim":"用三句话介绍自己","introExercise":"练一练","introDirections":"每题选一个答案，三题答对后保存完成记录。","introCorrect":"答对了。","introTryAgain":"再试一次。","introCheck":"检查答案","introSaving":"正在保存…","introSaved":"已完成，进度已保存。","introSaveFailed":"进度没有保存，请再点一次「检查答案」。",
+  "catalogLoading": "正在读取课程…",
+  "catalogEmpty": "还没有导入课程。",
+  "catalogStorageUnavailable": "本地存储不可用，无法读取课程。",
+  "catalogReadError": "无法读取本地课程。",
+  "catalogRetry": "重试",
+  "catalogCompleted": "已完成",
+  "catalogNotCompleted": "未完成",
+  "introTitle": "第 1 课：自我介绍",
+  "introCourse": "原创日语入门",
+  "introLevel": "初学者",
+  "introAim": "用三句话介绍自己",
+  "introExercise": "练一练",
+  "introDirections": "每题选一个答案，三题答对后保存完成记录。",
+  "introCorrect": "答对了。",
+  "introTryAgain": "再试一次。",
+  "introCheck": "检查答案",
+  "introSaving": "正在保存…",
+  "introSaved": "已完成，进度已保存。",
+  "introSaveFailed": "进度没有保存，请再点一次「检查答案」。",
   "lesson2Title": "第 2 课：这是什么？",
   "lesson2Aim": "目标：用日语询问并介绍身边的物品",
   "lesson3Title": "第 3 课：点饮料与结账",
@@ -118,8 +141,8 @@
   "kanaTapHelp": "点任一假名就能听发音。",
   "kanaPlay": "播放假名",
   "voiceTitle": "日语音色",
-  "voiceMei": "女声 Mei",
-  "voiceNitech": "男声 NIT",
+  "voiceMei": "女声 1（VOICEVOX Nemo）",
+  "voiceNitech": "男声 1（VOICEVOX Nemo）",
   "voiceSaveFailed": "无法保存音色，仍使用原来的声音。",
   "unitKanjiReading": "汉字与阅读",
   "unitGrammarVocabulary": "语法与词汇",
@@ -344,5 +367,7 @@
   "lesson99Title": "第 99 课：说明从哪件事开始改变",
   "lesson99Aim": "能在实际场景中说明从哪件事开始改变。",
   "lesson100Title": "第 100 课：回顾进步并确定下一步",
-  "lesson100Aim": "能在实际场景中回顾进步并确定下一步。"
+  "lesson100Aim": "能在实际场景中回顾进步并确定下一步。",
+  "kanaReadAll": "朗读全部",
+  "kanaStopAll": "停止朗读"
 }

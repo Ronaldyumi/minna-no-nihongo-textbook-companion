@@ -27,27 +27,61 @@ class _KanaPageState extends State<KanaPage> {
   KanaSymbol? _answer;
   String? _playingKana;
   bool _audioFailed = false;
+  bool _readingAll = false;
   int _audioToken = 0;
 
   void _endAudio() {
     _audioToken++;
-    if (_playingKana != null) stopLocalSpeech();
+    if (_playingKana != null || _readingAll) stopLocalSpeech();
+    _readingAll = false;
     _playingKana = null;
     _audioFailed = false;
   }
 
   Future<void> _say(String glyph) async {
-    final token = ++_audioToken;
     setState(() {
+      _endAudio();
       _playingKana = glyph;
       _audioFailed = false;
     });
+    final token = _audioToken;
     final result = await playLocalSpeech(glyph, 1);
     if (!mounted || token != _audioToken) return;
     setState(() {
       _playingKana = null;
       _audioFailed = result == 'error' || result == 'unavailable';
     });
+  }
+
+  Future<void> _sayAll() async {
+    final glyphs = kanaRows.expand((row) => row.symbols).map(_symbol).toList();
+    setState(() {
+      _endAudio();
+      _row = null;
+      _readingAll = true;
+    });
+    final token = _audioToken;
+    try {
+      final voice = await currentStudyVoice();
+      for (final glyph in glyphs) {
+        if (!mounted || token != _audioToken) return;
+        setState(() => _playingKana = glyph);
+        final result = await playLocalSpeech(glyph, 1, voice: voice);
+        if (!mounted || token != _audioToken) return;
+        if (result != 'played') {
+          if (result != 'stopped') setState(() => _audioFailed = true);
+          return;
+        }
+        await Future<void>.delayed(const Duration(milliseconds: 160));
+      }
+    } finally {
+      if (mounted && token == _audioToken) {
+        setState(() {
+          _playingKana = null;
+          _readingAll = false;
+        });
+      }
+    }
   }
 
   @override
@@ -113,6 +147,19 @@ class _KanaPageState extends State<KanaPage> {
                 ),
                 const SizedBox(height: 4),
                 if (!quiz) ...[
+                  if (bundledDialoguePlayback)
+                    Align(
+                      alignment: Alignment.centerLeft,
+                      child: OutlinedButton.icon(
+                        onPressed: _readingAll
+                            ? () => setState(_endAudio)
+                            : _sayAll,
+                        icon: Icon(_readingAll ? Icons.stop : Icons.volume_up),
+                        label: Text(
+                          _readingAll ? t.kanaStopAll : t.kanaReadAll,
+                        ),
+                      ),
+                    ),
                   DropdownButton<int>(
                     value: _row ?? -1,
                     onChanged: (value) => setState(() {

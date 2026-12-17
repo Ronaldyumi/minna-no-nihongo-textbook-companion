@@ -50,6 +50,12 @@ class EditionTwoLessonContent extends StatelessWidget {
         '本课词汇（${lesson.words.length + lesson.extra.length} 条）',
         Icons.translate_outlined,
         [
+          PlayFullDialogue.words(
+            lines: [
+              for (final (ja, _, _) in lesson.words) ja,
+              for (final (ja, _, _) in lesson.extra) ja,
+            ],
+          ),
           _panel('主词汇（${lesson.words.length} 条）', Icons.list_alt_outlined, [
             for (final (i, (ja, kana, cn)) in lesson.words.indexed)
               _StudyRow(ja: ja, hint: kana, meaning: cn, prefix: '${i + 1}.'),
@@ -60,6 +66,7 @@ class EditionTwoLessonContent extends StatelessWidget {
                 _StudyRow(ja: ja, hint: kana, meaning: cn),
             ]),
         ],
+        stopOnCollapse: true,
       ),
       _panel(
         '会话｜${lesson.title}',

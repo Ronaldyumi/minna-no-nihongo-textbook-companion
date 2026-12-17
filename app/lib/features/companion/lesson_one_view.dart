@@ -75,7 +75,20 @@ class _PdfVocabulary extends StatelessWidget {
       '本课词汇（${pdfLessonOneMainWords.length + pdfLessonOneExtraWords.length} 条）',
     ),
     expandedCrossAxisAlignment: CrossAxisAlignment.stretch,
+    onExpansionChanged: (open) {
+      if (!open) stopLocalSpeech();
+    },
     children: [
+      PlayFullDialogue.words(
+        lines: [
+          for (final (i, (ja, _, _)) in pdfLessonOneMainWords.indexed) ...[
+            ja,
+            for (final (number, altJa, _, _) in pdfLessonOneWordVariants)
+              if (number == i + 1) altJa,
+          ],
+          for (final (ja, _, _) in pdfLessonOneExtraWords) ja,
+        ],
+      ),
       ExpansionTile(
         key: const ValueKey('lesson-1-vocabulary-main'),
         title: Text('主词汇（${pdfLessonOneMainWords.length} 条）'),

@@ -902,13 +902,13 @@ abstract class AppLocalizations {
   /// No description provided for @voiceMei.
   ///
   /// In zh, this message translates to:
-  /// **'女声 Mei'**
+  /// **'女声 1（VOICEVOX Nemo）'**
   String get voiceMei;
 
   /// No description provided for @voiceNitech.
   ///
   /// In zh, this message translates to:
-  /// **'男声 NIT'**
+  /// **'男声 1（VOICEVOX Nemo）'**
   String get voiceNitech;
 
   /// No description provided for @voiceSaveFailed.
@@ -2140,6 +2140,18 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'能在实际场景中回顾进步并确定下一步。'**
   String get lesson100Aim;
+
+  /// No description provided for @kanaReadAll.
+  ///
+  /// In zh, this message translates to:
+  /// **'朗读全部'**
+  String get kanaReadAll;
+
+  /// No description provided for @kanaStopAll.
+  ///
+  /// In zh, this message translates to:
+  /// **'停止朗读'**
+  String get kanaStopAll;
 }
 
 class _AppLocalizationsDelegate

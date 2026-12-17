@@ -1,4 +1,5 @@
-{"@@locale":"zh_Hans",
+{
+  "@@locale": "zh_Hans",
   "lesson2Title": "第 2 课：这是什么？",
   "lesson2Aim": "目标：用日语询问并介绍身边的物品",
   "lesson3Title": "第 3 课：点饮料与结账",
@@ -85,8 +86,8 @@
   "kanaTapHelp": "点任一假名就能听发音。",
   "kanaPlay": "播放假名",
   "voiceTitle": "日语音色",
-  "voiceMei": "女声 Mei",
-  "voiceNitech": "男声 NIT",
+  "voiceMei": "女声 1（VOICEVOX Nemo）",
+  "voiceNitech": "男声 1（VOICEVOX Nemo）",
   "voiceSaveFailed": "无法保存音色，仍使用原来的声音。",
   "unitKanjiReading": "汉字与阅读",
   "unitGrammarVocabulary": "语法与词汇",
@@ -96,8 +97,8 @@
   "chapterBlurb": "阅读、听力与语法词汇 · 15 题",
   "chapterNote": "这是本单元的练习成绩，不会改动已保存的课程或错题进度。",
   "@chapterTitle": {
-  "breadcrumbCourses": "课程目录",
-  "breadcrumbLesson": "返回本课",
+    "breadcrumbCourses": "课程目录",
+    "breadcrumbLesson": "返回本课",
     "placeholders": {
       "start": {
         "type": "int"
@@ -303,5 +304,7 @@
   "lesson99Title": "第 99 课：说明从哪件事开始改变",
   "lesson99Aim": "能在实际场景中说明从哪件事开始改变。",
   "lesson100Title": "第 100 课：回顾进步并确定下一步",
-  "lesson100Aim": "能在实际场景中回顾进步并确定下一步。"
+  "lesson100Aim": "能在实际场景中回顾进步并确定下一步。",
+  "kanaReadAll": "朗读全部",
+  "kanaStopAll": "停止朗读"
 }

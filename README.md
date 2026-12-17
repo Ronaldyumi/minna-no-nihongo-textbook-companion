@@ -14,3 +14,8 @@
 若需要从源码构建，先将 materials/audio/ 下全部 ZIP 解压至 app/web/mnn_audio/（MP3 直接放在文件夹中）。评测 Release 已内置音频，不需另外解压音频分包。
 
 从 app/ 运行 flutter pub get、flutter test、flutter build web --no-wasm-dry-run --no-web-resources-cdn。网页构建须使用本地 HTTP 服务打开，不要直接双击 index.html。
+
+## Audio credits
+
+Japanese synthetic audio: VOICEVOX Nemo (Female 1 and Male 1). The voice engine is not included.
+https://voicevox.hiroshiba.jp/nemo/term/
